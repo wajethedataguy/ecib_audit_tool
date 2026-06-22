@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls /f/ecib_audit_tool_latest/ 2>/dev/null && echo \"EXISTS\" || echo \"NOT_FOUND\")",
+      "Bash(python _extract_observations.py)"
+    ]
+  }
+}

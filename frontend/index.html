@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ECIB Audit Platform</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">EA</div>
+      <div>
+        <strong>ECIB Audit</strong>
+        <span>Platform v1.0</span>
+      </div>
+    </div>
+    <nav>
+      <button class="nav-item active" data-screen="dashboard">Dashboard</button>
+      <button class="nav-item" data-screen="ingestion">Data Ingestion</button>
+      <button class="nav-item" data-screen="workspace">Workspace</button>
+      <button class="nav-item" data-screen="splitting">Splitting</button>
+      <button class="nav-item" data-screen="configuration">Audit Config</button>
+      <button class="nav-item" data-screen="execution">Execution</button>
+      <button class="nav-item" data-screen="results">Results</button>
+      <button class="nav-item" data-screen="export">Excel Export</button>
+      <button class="nav-item" data-screen="logs">Logs</button>
+    </nav>
+  </aside>
+
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <h1 id="screen-title">Dashboard</h1>
+        <p id="screen-subtitle">Audit engine status and recent activity</p>
+      </div>
+      <div class="top-actions">
+        <span id="engine-status" class="badge neutral">Checking</span>
+        <button id="refresh-btn" class="btn secondary">Refresh</button>
+      </div>
+    </header>
+
+    <section id="dashboard" class="screen active">
+      <div class="metrics">
+        <article class="metric-card"><span>Audit Engine</span><strong id="metric-engine">-</strong></article>
+        <article class="metric-card"><span>Observations</span><strong id="metric-observations">34</strong></article>
+        <article class="metric-card"><span>Registered Data</span><strong id="metric-files">0</strong></article>
+        <article class="metric-card"><span>Reports</span><strong id="metric-reports">0</strong></article>
+      </div>
+      <div class="action-grid">
+        <button class="action-card" data-screen-jump="ingestion"><strong>Upload Data</strong><span>Register raw ECIB files</span></button>
+        <button class="action-card" data-screen-jump="ingestion"><strong>Load Split Data</strong><span>Register month folders</span></button>
+        <button class="action-card" data-screen-jump="execution"><strong>Run Audit</strong><span>Execute all observations</span></button>
+        <button class="action-card" data-screen-jump="results"><strong>View Reports</strong><span>Review exceptions</span></button>
+        <button class="action-card" data-screen-jump="logs"><strong>Settings</strong><span>Workspace and logs</span></button>
+      </div>
+      <section class="panel">
+        <div class="panel-header"><h2>Last Execution</h2></div>
+        <div id="last-run" class="empty">No audit execution recorded yet.</div>
+      </section>
+    </section>
+
+    <section id="ingestion" class="screen">
+      <div class="toolbar">
+        <button id="select-raw-btn" class="btn primary">Upload Raw ECIB Files</button>
+        <button id="select-folder-btn" class="btn secondary">Load Split Folder</button>
+      </div>
+      <section class="panel">
+        <div class="panel-header"><h2>Registered Datasets</h2><span id="dataset-count" class="badge neutral">0 files</span></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>File Name</th><th>Month</th><th>Type</th><th>Size</th><th>Status</th><th>Split</th></tr></thead>
+            <tbody id="files-table"></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+
+    <section id="workspace" class="screen">
+      <section class="panel">
+        <div class="panel-header"><h2>Workspace Registry</h2></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Month</th><th>Workspace Path</th><th>Hash</th><th>Audit Status</th><th>Registered</th></tr></thead>
+            <tbody id="workspace-table"></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+
+    <section id="splitting" class="screen">
+      <div class="toolbar">
+        <button id="split-btn" class="btn primary">Split Pending Raw Files</button>
+      </div>
+      <section class="panel">
+        <div class="panel-header"><h2>Splitting Progress</h2><span id="split-status" class="badge neutral">Idle</span></div>
+        <ol id="split-log" class="step-log">
+          <li>Waiting for raw ECIB files.</li>
+        </ol>
+      </section>
+    </section>
+
+    <section id="configuration" class="screen">
+      <div class="toolbar">
+        <button id="run-selected-btn" class="btn secondary">Run Selected</button>
+        <button id="run-all-config-btn" class="btn primary">Run All Observations</button>
+      </div>
+      <section class="panel">
+        <div class="panel-header"><h2>Available Observations</h2><span class="badge neutral">Engine executes full set</span></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Select</th><th>Observation</th><th>Name</th><th>Risk Level</th><th>Status</th></tr></thead>
+            <tbody id="observations-table"></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+
+    <section id="execution" class="screen">
+      <div class="toolbar">
+        <button id="run-audit-btn" class="btn primary">Run Complete Audit</button>
+        <button id="open-reports-btn" class="btn secondary">Open Report Folder</button>
+      </div>
+      <section class="panel">
+        <div class="panel-header"><h2>Audit Execution</h2><span id="execution-step" class="badge neutral">Idle</span></div>
+        <div class="progress"><div id="execution-progress"></div></div>
+        <div class="metrics compact">
+          <article class="metric-card"><span>Records Scanned</span><strong id="exec-records">0</strong></article>
+          <article class="metric-card"><span>Exceptions Found</span><strong id="exec-exceptions">0</strong></article>
+          <article class="metric-card"><span>Processing Time</span><strong id="exec-time">0s</strong></article>
+        </div>
+        <pre id="execution-log" class="log-box">Waiting to start audit.</pre>
+      </section>
+    </section>
+
+    <section id="results" class="screen">
+      <div class="metrics">
+        <article class="metric-card"><span>Total Observations</span><strong id="res-observations">34</strong></article>
+        <article class="metric-card"><span>Total Exceptions</span><strong id="res-total">0</strong></article>
+        <article class="metric-card risk-high"><span>High Risk</span><strong id="res-high">0</strong></article>
+        <article class="metric-card risk-medium"><span>Medium Risk</span><strong id="res-medium">0</strong></article>
+        <article class="metric-card risk-low"><span>Low Risk</span><strong id="res-low">0</strong></article>
+      </div>
+      <section class="panel">
+        <div class="panel-header"><h2>Observation Summary</h2></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Observation</th><th>Label</th><th>Severity</th><th>Month</th><th>Count</th></tr></thead>
+            <tbody id="observation-summary-table"></tbody>
+          </table>
+        </div>
+      </section>
+      <section class="panel">
+        <div class="panel-header"><h2>Exception Detail</h2></div>
+        <div class="filters">
+          <input id="filter-observation" placeholder="Observation">
+          <input id="filter-branch" placeholder="Branch">
+          <input id="filter-borrower" placeholder="Borrower">
+          <input id="filter-month" placeholder="Month">
+          <input id="filter-severity" placeholder="Severity">
+          <button id="apply-filters-btn" class="btn secondary">Apply</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Observation</th><th>Severity</th><th>Record Type</th><th>Borrower</th><th>Branch</th><th>Loan</th><th>Month</th><th>Detail</th></tr></thead>
+            <tbody id="exceptions-table"></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+
+    <section id="export" class="screen">
+      <section class="panel export-panel">
+        <div class="panel-header"><h2>Excel Workbook</h2><span class="badge success">Existing export engine</span></div>
+        <div class="check-grid">
+          <label><input type="checkbox" checked> Executive Summary</label>
+          <label><input type="checkbox" checked> Observation Summary</label>
+          <label><input type="checkbox" checked> Exception Detail</label>
+          <label><input type="checkbox" checked> Portfolio Summary</label>
+          <label><input type="checkbox" checked> NPL Summary</label>
+          <label><input type="checkbox" checked> Write-Off Summary</label>
+        </div>
+        <button id="export-all-btn" class="btn primary">Generate Final Workbook</button>
+        <p id="export-path" class="muted"></p>
+      </section>
+    </section>
+
+    <section id="logs" class="screen">
+      <div class="toolbar">
+        <select id="log-channel"><option value="app">System Logs</option><option value="audit">Audit Logs</option><option value="error">Error Logs</option></select>
+        <input id="log-query" placeholder="Search logs">
+        <button id="load-logs-btn" class="btn secondary">Search</button>
+      </div>
+      <section class="panel">
+        <div class="panel-header"><h2>Application Logs</h2></div>
+        <pre id="app-logs" class="log-box">No logs loaded.</pre>
+      </section>
+    </section>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

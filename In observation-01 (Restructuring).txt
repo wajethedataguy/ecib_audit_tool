@@ -1,0 +1,21 @@
+In observation-01 (Restructuring):
+fields and values should be same as annexure  Values for comparison is missing plus check so values columns are needed for now they are missing
+
+In observation-02 (Provisioning all logics outputs are in a same file for both individual and corporate):
+Values for comparison is missing plus check so values columns are needed for now they are missing
+
+In observation-03 (Collateral):
+Values for comparison is missing plus check so values columns are needed for now they are missing
+In logic b  collateral dropped i want those account where at least dropped in any month 
+
+In observation-04 (Discrepancies in borrower limits):
+Values for comparison is missing plus check so values columns are needed for now they are missing
+duplication not needed to verify we just need only one records for particular account number
+
+
+In observation-05 (Incorrect Classification):
+Values for comparison is missing plus check so values columns are needed for now they are missing
+highlighted fields of annexure are needed in our output 
+loan class filter is needed in over all output files
+
+

@@ -1,0 +1,1639 @@
+[2026-06-01T12:26:19] Splitting eCIB_Data_27_December_2025.csv
+[2026-06-02T09:34:30] Splitting eCIB_Data_27_December_2025.csv
+[2026-06-02T09:38:19] Splitting eCIB_Data_27_December_2025.csv
+[2026-06-02T10:00:36] Splitting eCIB_Data_27_December_2025.csv
+[2026-06-02T10:21:44] Splitting eCIB_Data_27_December_2025.csv
+[2026-06-02T10:27:58] Splitting eCIB_Data_27_December_2025.csv
+[2026-06-02T10:28:05] Splitting eCIB_Data_27_August_2025.csv
+[2026-06-02T10:28:16] Splitting eCIB_Data_27_November_2025.csv
+[2026-06-02T10:28:24] Splitting eCIB_Data_27_October_2025.csv
+[2026-06-02T10:28:35] Splitting eCIB_Data_27_September_2025.csv
+[2026-06-02T10:28:46] Splitting Revised_eCIB_Data_27_July_2025.csv
+[2026-06-02T10:40:15] ======================================================================
+[2026-06-02T10:40:15] eCIB INTERNAL AUDIT ANALYTICS FRAMEWORK v2.0
+[2026-06-02T10:40:15] Run : 2026-06-02 10:30:19
+[2026-06-02T10:40:15] ======================================================================
+[2026-06-02T10:40:15] 
+[2026-06-02T10:40:15] ────────────────────────────────────────────────────────────
+[2026-06-02T10:40:15] Processing : eCIB_Data_27_December_2025 — splits
+[2026-06-02T10:40:15] ────────────────────────────────────────────────────────────
+[2026-06-02T10:40:15] 
+[2026-06-02T10:40:15] [Loader] Loaded 16 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_December_2025\splits
+[2026-06-02T10:40:15]   B        →      934 records
+[2026-06-02T10:40:15]   C_D      →    9,775 records
+[2026-06-02T10:40:15]   C_LC     →    8,712 records
+[2026-06-02T10:40:15]   C_LD     →    9,264 records
+[2026-06-02T10:40:15]   C_LW     →       10 records
+[2026-06-02T10:40:15]   C_OGC    →    3,751 records
+[2026-06-02T10:40:15]   C_OS     →    5,093 records
+[2026-06-02T10:40:15]   C_P      →    3,978 records
+[2026-06-02T10:40:15]   H        →        1 records
+[2026-06-02T10:40:15]   I_CB     →    1,468 records
+[2026-06-02T10:40:15]   I_EB     →  421,106 records
+[2026-06-02T10:40:15]   I_LC     →   64,185 records
+[2026-06-02T10:40:15]   I_LD     →  691,526 records
+[2026-06-02T10:40:15]   I_LW     →   25,559 records
+[2026-06-02T10:40:15]   I_P      →  589,754 records
+[2026-06-02T10:40:15]   I_SC     →  100,368 records
+[2026-06-02T10:40:15]   FI_CODE : 27  |  AS_OF_DATE : 2025-12-31 00:00:00  |  VERSION : 2020-10-31
+[2026-06-02T10:40:15] 
+[2026-06-02T10:40:15]   Exceptions logged : 763,543
+[2026-06-02T10:40:15] Severity
+[2026-06-02T10:40:15] CRITICAL      2399
+[2026-06-02T10:40:15] HIGH        609720
+[2026-06-02T10:40:15] LOW           1680
+[2026-06-02T10:40:15] MEDIUM      149744
+[2026-06-02T10:40:15] 
+[2026-06-02T10:40:15] ────────────────────────────────────────────────────────────
+[2026-06-02T10:40:15] Processing : eCIB_Data_27_August_2025 — splits
+[2026-06-02T10:40:15] ────────────────────────────────────────────────────────────
+[2026-06-02T10:40:15] 
+[2026-06-02T10:40:15] [Loader] Loaded 15 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_August_2025\splits
+[2026-06-02T10:40:15]   B        →      883 records
+[2026-06-02T10:40:15]   C_D      →   10,063 records
+[2026-06-02T10:40:15]   C_LC     →   10,568 records
+[2026-06-02T10:40:15]   C_LD     →   10,873 records
+[2026-06-02T10:40:15]   C_OGC    →    3,718 records
+[2026-06-02T10:40:15]   C_OS     →    5,293 records
+[2026-06-02T10:40:15]   C_P      →    3,943 records
+[2026-06-02T10:40:15]   H        →        1 records
+[2026-06-02T10:40:15]   I_CB     →    1,411 records
+[2026-06-02T10:40:15]   I_EB     →  433,156 records
+[2026-06-02T10:40:15]   I_LC     →   60,399 records
+[2026-06-02T10:40:15]   I_LD     →  668,256 records
+[2026-06-02T10:40:15]   I_LW     →   22,909 records
+[2026-06-02T10:40:15]   I_P      →  572,386 records
+[2026-06-02T10:40:15]   I_SC     →  102,144 records
+[2026-06-02T10:40:15] 
+[2026-06-02T10:40:15]   Exceptions logged : 811,675
+[2026-06-02T10:40:15] Severity
+[2026-06-02T10:40:15] CRITICAL      2430
+[2026-06-02T10:40:15] HIGH        691486
+[2026-06-02T10:40:15] LOW           1392
+[2026-06-02T10:40:15] MEDIUM      116367
+[2026-06-02T10:40:15] 
+[2026-06-02T10:40:15] ────────────────────────────────────────────────────────────
+[2026-06-02T10:40:15] Processing : eCIB_Data_27_November_2025 — splits
+[2026-06-02T10:40:15] ────────────────────────────────────────────────────────────
+[2026-06-02T10:40:15] 
+[2026-06-02T10:40:15] [Loader] Loaded 15 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_November_2025\splits
+[2026-06-02T10:40:15]   B        →      908 records
+[2026-06-02T10:40:15]   C_D      →    9,730 records
+[2026-06-02T10:40:15]   C_LD     →    8,228 records
+[2026-06-02T10:40:15]   C_LW     →        4 records
+[2026-06-02T10:40:15]   C_OGC    →    2,305 records
+[2026-06-02T10:40:15]   C_OS     →    5,118 records
+[2026-06-02T10:40:15]   C_P      →    3,956 records
+[2026-06-02T10:40:15]   H        →        1 records
+[2026-06-02T10:40:15]   I_CB     →    1,487 records
+[2026-06-02T10:40:15]   I_EB     →  423,395 records
+[2026-06-02T10:40:15]   I_LC     →   62,248 records
+[2026-06-02T10:40:15]   I_LD     →  683,897 records
+[2026-06-02T10:40:15]   I_LW     →   23,888 records
+[2026-06-02T10:40:15]   I_P      →  585,669 records
+[2026-06-02T10:40:15]   I_SC     →  100,796 records
+[2026-06-02T10:40:15] 
+[2026-06-02T10:40:15]   Exceptions logged : 846,439
+[2026-06-02T10:40:15] Severity
+[2026-06-02T10:40:15] CRITICAL      2402
+[2026-06-02T10:40:15] HIGH        691446
+[2026-06-02T10:40:15] LOW           1583
+[2026-06-02T10:40:15] MEDIUM      151008
+[2026-06-02T10:40:15] 
+[2026-06-02T10:40:15] ────────────────────────────────────────────────────────────
+[2026-06-02T10:40:15] Processing : eCIB_Data_27_October_2025 — splits
+[2026-06-02T10:40:15] ────────────────────────────────────────────────────────────
+[2026-06-02T10:40:15] 
+[2026-06-02T10:40:15] [Loader] Loaded 16 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_October_2025\splits
+[2026-06-02T10:40:15]   B        →      907 records
+[2026-06-02T10:40:15]   C_D      →    9,870 records
+[2026-06-02T10:40:15]   C_LC     →   11,027 records
+[2026-06-02T10:40:15]   C_LD     →   11,350 records
+[2026-06-02T10:40:15]   C_LW     →        6 records
+[2026-06-02T10:40:15]   C_OGC    →    2,318 records
+[2026-06-02T10:40:15]   C_OS     →    5,171 records
+[2026-06-02T10:40:15]   C_P      →    4,045 records
+[2026-06-02T10:40:15]   H        →        1 records
+[2026-06-02T10:40:15]   I_CB     →    1,512 records
+[2026-06-02T10:40:15]   I_EB     →  427,109 records
+[2026-06-02T10:40:15]   I_LC     →   63,271 records
+[2026-06-02T10:40:15]   I_LD     →  680,883 records
+[2026-06-02T10:40:15]   I_LW     →   24,174 records
+[2026-06-02T10:40:15]   I_P      →  582,402 records
+[2026-06-02T10:40:15]   I_SC     →  101,107 records
+[2026-06-02T10:40:15] 
+[2026-06-02T10:40:15]   Exceptions logged : 882,994
+[2026-06-02T10:40:15] Severity
+[2026-06-02T10:40:15] CRITICAL      2414
+[2026-06-02T10:40:15] HIGH        728271
+[2026-06-02T10:40:15] LOW           1510
+[2026-06-02T10:40:15] MEDIUM      150799
+[2026-06-02T10:40:15] 
+[2026-06-02T10:40:15] ────────────────────────────────────────────────────────────
+[2026-06-02T10:40:15] Processing : eCIB_Data_27_September_2025 — splits
+[2026-06-02T10:40:15] ────────────────────────────────────────────────────────────
+[2026-06-02T10:40:15] 
+[2026-06-02T10:40:15] [Loader] Loaded 16 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_September_2025\splits
+[2026-06-02T10:40:15]   B        →      895 records
+[2026-06-02T10:40:15]   C_D      →    9,971 records
+[2026-06-02T10:40:15]   C_LC     →   10,837 records
+[2026-06-02T10:40:15]   C_LD     →   12,096 records
+[2026-06-02T10:40:15]   C_LW     →        2 records
+[2026-06-02T10:40:15]   C_OGC    →    2,367 records
+[2026-06-02T10:40:15]   C_OS     →    5,247 records
+[2026-06-02T10:40:15]   C_P      →    4,010 records
+[2026-06-02T10:40:15]   H        →        1 records
+[2026-06-02T10:40:15]   I_CB     →    1,488 records
+[2026-06-02T10:40:15]   I_EB     →  430,565 records
+[2026-06-02T10:40:15]   I_LC     →   61,814 records
+[2026-06-02T10:40:15]   I_LD     →  678,410 records
+[2026-06-02T10:40:15]   I_LW     →   24,497 records
+[2026-06-02T10:40:15]   I_P      →  579,600 records
+[2026-06-02T10:40:15]   I_SC     →  101,776 records
+[2026-06-02T10:40:15] 
+[2026-06-02T10:40:15]   Exceptions logged : 919,300
+[2026-06-02T10:40:15] Severity
+[2026-06-02T10:40:15] CRITICAL      2480
+[2026-06-02T10:40:15] HIGH        762074
+[2026-06-02T10:40:15] LOW           1438
+[2026-06-02T10:40:15] MEDIUM      153308
+[2026-06-02T10:40:15] 
+[2026-06-02T10:40:15] ────────────────────────────────────────────────────────────
+[2026-06-02T10:40:15] Processing : Revised_eCIB_Data_27_July_2025 — splits
+[2026-06-02T10:40:15] ────────────────────────────────────────────────────────────
+[2026-06-02T10:40:15] 
+[2026-06-02T10:40:15] [Loader] Loaded 16 datasets from F:\ecib_audit_tool_latest\workspace\months\Revised_eCIB_Data_27_July_2025\splits
+[2026-06-02T10:40:15]   B        →      874 records
+[2026-06-02T10:40:15]   C_D      →   10,130 records
+[2026-06-02T10:40:15]   C_LC     →   10,133 records
+[2026-06-02T10:40:15]   C_LD     →   10,512 records
+[2026-06-02T10:40:15]   C_LW     →        1 records
+[2026-06-02T10:40:15]   C_OGC    →    3,807 records
+[2026-06-02T10:40:15]   C_OS     →    5,270 records
+[2026-06-02T10:40:15]   C_P      →    3,911 records
+[2026-06-02T10:40:15]   H        →        1 records
+[2026-06-02T10:40:15]   I_CB     →    1,292 records
+[2026-06-02T10:40:15]   I_EB     →  434,438 records
+[2026-06-02T10:40:15]   I_LC     →   58,745 records
+[2026-06-02T10:40:15]   I_LD     →  690,974 records
+[2026-06-02T10:40:15]   I_LW     →   23,194 records
+[2026-06-02T10:40:15]   I_P      →  572,226 records
+[2026-06-02T10:40:15]   I_SC     →   98,788 records
+[2026-06-02T10:40:15] 
+[2026-06-02T10:40:15]   Exceptions logged : 1,153,669
+[2026-06-02T10:40:15] Severity
+[2026-06-02T10:40:15] CRITICAL      2438
+[2026-06-02T10:40:15] HIGH        979730
+[2026-06-02T10:40:15] LOW           1338
+[2026-06-02T10:40:15] MEDIUM      170163
+[2026-06-02T10:40:15] 
+[2026-06-02T10:40:15] ────────────────────────────────────────────────────────────
+[2026-06-02T10:40:15] Running cross-month observations (6 months)
+[2026-06-02T10:40:15] ────────────────────────────────────────────────────────────
+[2026-06-02T10:40:15] 
+[2026-06-02T10:40:15] [Export] Writing → F:\ecib_audit_tool_latest\reports\eCIB_Audit_Findings_20260602_103019.xlsx
+[2026-06-02T10:40:15] [Export] Writing per-observation CSVs → F:\ecib_audit_tool_latest\reports\eCIB_Audit_Findings_20260602_103019_DETAIL/
+[2026-06-02T10:40:15]   Obs1-Restructuring                            →      1,195 rows
+[2026-06-02T10:40:15]   Obs10-Branch                                  →      1,830 rows
+[2026-06-02T10:40:15]   Obs11-BusinessType                            →     28,956 rows
+[2026-06-02T10:40:15]   Obs12-Employment                              →  2,393,680 rows
+[2026-06-02T10:40:15]   Obs13-LoanMaturityDate                        →     24,506 rows
+[2026-06-02T10:40:15]   Obs15-InterimUpdates                          →      9,735 rows
+[2026-06-02T10:40:15]   Obs17-DataValidation                          →    258,632 rows
+[2026-06-02T10:40:15]   Obs18-FutureDates-IP                          →         40 rows
+[2026-06-02T10:40:15]   Obs19-CoBorrowerDup                           →         72 rows
+[2026-06-02T10:40:15]   Obs2-Provisioning                             →    481,116 rows
+[2026-06-02T10:40:15]   Obs21-CNIC-Integrity                          →         92 rows
+[2026-06-02T10:40:15]   Obs23-Negative-Amounts                        →          5 rows
+[2026-06-02T10:40:15]   Obs25-Unsecured-Limit                         →    520,714 rows
+[2026-06-02T10:40:15]   Obs26-Date-Sequences                          →      5,156 rows
+[2026-06-02T10:40:15]   Obs28-Invalid-Codes                           →          1 rows
+[2026-06-02T10:40:15]   Obs29-WriteOff-Consistency                    →      2,638 rows
+[2026-06-02T10:40:15]   Obs3-Collateral                               →    124,687 rows
+[2026-06-02T10:40:15]   Obs30-Overdue-Buckets                         →     14,286 rows
+[2026-06-02T10:40:15]   Obs34-Cross-Month-DropOff                     →     10,000 rows
+[2026-06-02T10:40:15]   Obs4-Limits                                   →    569,488 rows
+[2026-06-02T10:40:15]   Obs5-Classification                           →    873,732 rows
+[2026-06-02T10:40:15]   Obs6-DuplicateLoanAccNo                       →     47,904 rows
+[2026-06-02T10:40:15]   Obs7-WriteOff                                 →     19,041 rows
+[2026-06-02T10:40:15]   Obs8-CLC-Omission                             →          6 rows
+[2026-06-02T10:40:15]   Obs9-COS-Anomalies                            →        108 rows
+[2026-06-02T10:40:15] [Export] Complete → F:\ecib_audit_tool_latest\reports\eCIB_Audit_Findings_20260602_103019.xlsx
+[2026-06-02T10:40:15] 
+[2026-06-02T10:40:15] ======================================================================
+[2026-06-02T10:40:15] COMBINED EXCEPTION SUMMARY
+[2026-06-02T10:40:15] ======================================================================
+[2026-06-02T10:40:15]                Observation                                                                       Obs_Label Severity   Count
+[2026-06-02T10:40:15]         Obs1-Restructuring                                              Repeated Restructuring Cross-Month     HIGH     897
+[2026-06-02T10:40:15]         Obs1-Restructuring                                                          Repeated Restructuring     HIGH     298
+[2026-06-02T10:40:15]               Obs10-Branch                                                         10b-UAN as Branch Phone   MEDIUM    1776
+[2026-06-02T10:40:15]               Obs10-Branch                                                       10a-Zone-Address Mismatch     HIGH      54
+[2026-06-02T10:40:15]         Obs11-BusinessType                                              11-PvtLtd Name Wrong Business Type     HIGH   28956
+[2026-06-02T10:40:15]           Obs12-Employment                                               12a-EmployeeSince vs LOS Mismatch     HIGH 1767265
+[2026-06-02T10:40:15]           Obs12-Employment                                                         12b-Missing Designation   MEDIUM  625295
+[2026-06-02T10:40:15]           Obs12-Employment                                                           12b-Vague Designation   MEDIUM    1120
+[2026-06-02T10:40:15]     Obs13-LoanMaturityDate                                                        13-LoanDate=MaturityDate     HIGH   24399
+[2026-06-02T10:40:15]     Obs13-LoanMaturityDate                                                        13-MaturityDate<LoanDate     HIGH     107
+[2026-06-02T10:40:15]       Obs15-InterimUpdates                                              15-Possible Delayed Interim Update   MEDIUM    9732
+[2026-06-02T10:40:15]       Obs15-InterimUpdates                                            15-Paid-Full But DUE_SINCE Populated     HIGH       3
+[2026-06-02T10:40:15]       Obs17-DataValidation                                                    17-Zero Interest Rate (I_LD)   MEDIUM  245726
+[2026-06-02T10:40:15]       Obs17-DataValidation                                             17-Limit Statistical Outlier (I_LD)      LOW    8840
+[2026-06-02T10:40:15]       Obs17-DataValidation                                                    17-Zero Interest Rate (C_LD)   MEDIUM    3959
+[2026-06-02T10:40:15]       Obs17-DataValidation                                             17-Limit Statistical Outlier (C_LD)      LOW     101
+[2026-06-02T10:40:15]       Obs17-DataValidation                                                    17-Interest Rate >50% (I_LD)   MEDIUM       6
+[2026-06-02T10:40:15]       Obs18-FutureDates-IP                                                  18-UpdateDate<RelationshipDate   MEDIUM      40
+[2026-06-02T10:40:15]        Obs19-CoBorrowerDup                                                         19-Dup Co-Borrower CNIC   MEDIUM      36
+[2026-06-02T10:40:15]        Obs19-CoBorrowerDup                                                         19-Dup Co-Borrower Name   MEDIUM      36
+[2026-06-02T10:40:15]          Obs2-Provisioning                                                       2c-NPL No Provision (Ind)     HIGH  475197
+[2026-06-02T10:40:15]          Obs2-Provisioning                                                         2a-Prov>Principal (Ind)     HIGH    4009
+[2026-06-02T10:40:15]          Obs2-Provisioning                                                      2c-NPL No Provision (Corp)     HIGH    1330
+[2026-06-02T10:40:15]          Obs2-Provisioning                                               2b-Prov with Zero Principal (Ind)     HIGH     536
+[2026-06-02T10:40:15]          Obs2-Provisioning                                                        2a-Prov>Principal (Corp)     HIGH      44
+[2026-06-02T10:40:15]       Obs21-CNIC-Integrity                                                      21d-CNIC Missing Post-2005     HIGH      92
+[2026-06-02T10:40:15]     Obs23-Negative-Amounts                                                 23-Negative TOTAL_MARKUP_AMOUNT     HIGH       5
+[2026-06-02T10:40:15]      Obs25-Unsecured-Limit                                                     25-Unsecured Ind Limit>499K     HIGH  520617
+[2026-06-02T10:40:15]      Obs25-Unsecured-Limit                                                    25-Unsecured Corp Limit>499K     HIGH      97
+[2026-06-02T10:40:15]       Obs26-Date-Sequences                                                     26b-LoanDate<RelDate (I_LD)     HIGH    4884
+[2026-06-02T10:40:15]       Obs26-Date-Sequences                                                    26d-DueSince<LoanDate (I_LD)     HIGH     248
+[2026-06-02T10:40:15]       Obs26-Date-Sequences                                                    26d-DueSince<LoanDate (C_LD)     HIGH      24
+[2026-06-02T10:40:15]        Obs28-Invalid-Codes                                                    28-Invalid LOAN_CLASS (I_LD)     HIGH       1
+[2026-06-02T10:40:15] Obs29-WriteOff-Consistency                                                           29d-WO>10Years (I_LW)   MEDIUM    2448
+[2026-06-02T10:40:15] Obs29-WriteOff-Consistency                                                    29c-Recovery>WriteOff (I_LW)     HIGH     133
+[2026-06-02T10:40:15] Obs29-WriteOff-Consistency                                                         29e-Big WriteOff (I_LW)   MEDIUM      46
+[2026-06-02T10:40:15] Obs29-WriteOff-Consistency                                                    29c-Recovery>WriteOff (C_LW)     HIGH       8
+[2026-06-02T10:40:15] Obs29-WriteOff-Consistency                                                    29a-WO Date No Amount (I_LW)     HIGH       3
+[2026-06-02T10:40:15]            Obs3-Collateral     3b-Collateral Dropped (eCIB_Data_27_August_2025→eCIB_Data_27_December_2025)     HIGH   66445
+[2026-06-02T10:40:15]            Obs3-Collateral   3b-Collateral Dropped (eCIB_Data_27_October_2025→eCIB_Data_27_September_2025)     HIGH   20502
+[2026-06-02T10:40:15]            Obs3-Collateral   3b-Collateral Dropped (eCIB_Data_27_December_2025→eCIB_Data_27_November_2025)     HIGH   18484
+[2026-06-02T10:40:15]            Obs3-Collateral    3b-Collateral Dropped (eCIB_Data_27_November_2025→eCIB_Data_27_October_2025)     HIGH   10071
+[2026-06-02T10:40:15]            Obs3-Collateral 3b-Collateral Dropped (Revised_eCIB_Data_27_July_2025→eCIB_Data_27_August_2025)     HIGH    7148
+[2026-06-02T10:40:15]            Obs3-Collateral                                                        3a-Collateral=TotalLimit   MEDIUM    1169
+[2026-06-02T10:40:15]            Obs3-Collateral                                                         3a-Collateral<Principal     HIGH     852
+[2026-06-02T10:40:15]            Obs3-Collateral                                                        3a-Collateral<TotalLimit     HIGH      16
+[2026-06-02T10:40:15]      Obs30-Overdue-Buckets                                                   30a-Regular 90+ Overdue (Ind) CRITICAL   14049
+[2026-06-02T10:40:15]      Obs30-Overdue-Buckets                                                 30b-Regular 365+ Overdue (Corp) CRITICAL     237
+[2026-06-02T10:40:15]  Obs34-Cross-Month-DropOff  34-Loan DropOff (C_LD Revised_eCIB_Data_27_July_2025→eCIB_Data_27_August_2025)   MEDIUM    1000
+[2026-06-02T10:40:15]  Obs34-Cross-Month-DropOff      34-Loan DropOff (C_LD eCIB_Data_27_August_2025→eCIB_Data_27_December_2025)   MEDIUM    1000
+[2026-06-02T10:40:15]  Obs34-Cross-Month-DropOff    34-Loan DropOff (C_LD eCIB_Data_27_December_2025→eCIB_Data_27_November_2025)   MEDIUM    1000
+[2026-06-02T10:40:15]  Obs34-Cross-Month-DropOff     34-Loan DropOff (C_LD eCIB_Data_27_November_2025→eCIB_Data_27_October_2025)   MEDIUM    1000
+[2026-06-02T10:40:15]  Obs34-Cross-Month-DropOff    34-Loan DropOff (C_LD eCIB_Data_27_October_2025→eCIB_Data_27_September_2025)   MEDIUM    1000
+[2026-06-02T10:40:15]  Obs34-Cross-Month-DropOff  34-Loan DropOff (I_LD Revised_eCIB_Data_27_July_2025→eCIB_Data_27_August_2025)   MEDIUM    1000
+[2026-06-02T10:40:15]  Obs34-Cross-Month-DropOff      34-Loan DropOff (I_LD eCIB_Data_27_August_2025→eCIB_Data_27_December_2025)   MEDIUM    1000
+[2026-06-02T10:40:15]  Obs34-Cross-Month-DropOff    34-Loan DropOff (I_LD eCIB_Data_27_December_2025→eCIB_Data_27_November_2025)   MEDIUM    1000
+[2026-06-02T10:40:15]  Obs34-Cross-Month-DropOff     34-Loan DropOff (I_LD eCIB_Data_27_November_2025→eCIB_Data_27_October_2025)   MEDIUM    1000
+[2026-06-02T10:40:15]  Obs34-Cross-Month-DropOff    34-Loan DropOff (I_LD eCIB_Data_27_October_2025→eCIB_Data_27_September_2025)   MEDIUM    1000
+[2026-06-02T10:40:15]                Obs4-Limits                                                        4c-Limit<Principal (Ind)     HIGH  186197
+[2026-06-02T10:40:15]                Obs4-Limits          4b-Limit Dropped (eCIB_Data_27_August_2025→eCIB_Data_27_December_2025)     HIGH  184315
+[2026-06-02T10:40:15]                Obs4-Limits        4b-Limit Dropped (eCIB_Data_27_December_2025→eCIB_Data_27_November_2025)     HIGH   80464
+[2026-06-02T10:40:15]                Obs4-Limits         4b-Limit Dropped (eCIB_Data_27_November_2025→eCIB_Data_27_October_2025)     HIGH   45996
+[2026-06-02T10:40:15]                Obs4-Limits        4b-Limit Dropped (eCIB_Data_27_October_2025→eCIB_Data_27_September_2025)     HIGH   42982
+[2026-06-02T10:40:15]                Obs4-Limits      4b-Limit Dropped (Revised_eCIB_Data_27_July_2025→eCIB_Data_27_August_2025)     HIGH   18647
+[2026-06-02T10:40:15]                Obs4-Limits                                                       4c-Limit<Principal (Corp)     HIGH    7965
+[2026-06-02T10:40:15]                Obs4-Limits                                                                4a-Limit=1 (Ind)     HIGH    2922
+[2026-06-02T10:40:15]        Obs5-Classification                                                                5d-NPL Prov=0or1     HIGH  477411
+[2026-06-02T10:40:15]        Obs5-Classification                                                       5b-NPL No Overdue Amounts     HIGH  395671
+[2026-06-02T10:40:15]        Obs5-Classification                                                         5c-Provision on Regular     HIGH     374
+[2026-06-02T10:40:15]        Obs5-Classification                                                    5a-Regular with 365d Overdue CRITICAL     276
+[2026-06-02T10:40:15]    Obs6-DuplicateLoanAccNo                                                6-Same LoanAccNo Multi Borrowers     HIGH   47904
+[2026-06-02T10:40:15]              Obs7-WriteOff       7c-IND WO Dropped (eCIB_Data_27_December_2025→eCIB_Data_27_November_2025)     HIGH    9128
+[2026-06-02T10:40:15]              Obs7-WriteOff         7c-IND WO Dropped (eCIB_Data_27_August_2025→eCIB_Data_27_December_2025)     HIGH    7095
+[2026-06-02T10:40:15]              Obs7-WriteOff        7c-IND WO Dropped (eCIB_Data_27_November_2025→eCIB_Data_27_October_2025)     HIGH    1170
+[2026-06-02T10:40:15]              Obs7-WriteOff       7c-IND WO Dropped (eCIB_Data_27_October_2025→eCIB_Data_27_September_2025)     HIGH     862
+[2026-06-02T10:40:15]              Obs7-WriteOff     7c-IND WO Dropped (Revised_eCIB_Data_27_July_2025→eCIB_Data_27_August_2025)     HIGH     701
+[2026-06-02T10:40:15]              Obs7-WriteOff                                             7b-IND WO Multi-CNIC Same LoanAccNo     HIGH      73
+[2026-06-02T10:40:15]              Obs7-WriteOff                                                             7a-Corp WO Repeated     HIGH      12
+[2026-06-02T10:40:15]          Obs8-CLC-Omission                                               8-Secured Corp Loan No Collateral     HIGH       5
+[2026-06-02T10:40:15]          Obs8-CLC-Omission                                                             C_LC Dataset Absent CRITICAL       1
+[2026-06-02T10:40:15]         Obs9-COS-Anomalies                                                9b-Corporate Name in Father Name     HIGH     108
+[2026-06-02T10:40:15] 
+[2026-06-02T10:40:15] Total exceptions : 5,387,620
+[2026-06-02T10:40:15] Output           : F:\ecib_audit_tool_latest\reports\eCIB_Audit_Findings_20260602_103019.xlsx
+[2026-06-02T10:40:15] ======================================================================
+[2026-06-02T16:47:48] Splitting eCIB_Data_27_December_2025.csv
+[2026-06-02T16:47:51] Splitting eCIB_Data_27_August_2025.csv
+[2026-06-02T16:47:58] Splitting eCIB_Data_27_November_2025.csv
+[2026-06-02T16:48:07] Splitting eCIB_Data_27_October_2025.csv
+[2026-06-02T16:48:18] Splitting eCIB_Data_27_September_2025.csv
+[2026-06-02T16:48:22] Splitting Revised_eCIB_Data_27_July_2025.csv
+[2026-06-02T17:04:50] Splitting eCIB_Data_27_December_2025.csv
+[2026-06-02T17:04:53] Splitting eCIB_Data_27_August_2025.csv
+[2026-06-02T17:04:57] Splitting eCIB_Data_27_November_2025.csv
+[2026-06-02T17:05:01] Splitting eCIB_Data_27_October_2025.csv
+[2026-06-02T17:05:04] Splitting eCIB_Data_27_September_2025.csv
+[2026-06-02T17:05:08] Splitting Revised_eCIB_Data_27_July_2025.csv
+[2026-06-02T17:15:40] Splitting eCIB_Data_27_December_2025.csv
+[2026-06-02T17:15:44] Splitting eCIB_Data_27_August_2025.csv
+[2026-06-02T17:15:47] Splitting eCIB_Data_27_November_2025.csv
+[2026-06-02T17:15:50] Splitting eCIB_Data_27_October_2025.csv
+[2026-06-02T17:15:54] Splitting eCIB_Data_27_September_2025.csv
+[2026-06-02T17:15:57] Splitting Revised_eCIB_Data_27_July_2025.csv
+[2026-06-02T17:25:42] ======================================================================
+[2026-06-02T17:25:42] eCIB INTERNAL AUDIT ANALYTICS FRAMEWORK v2.0
+[2026-06-02T17:25:42] Run : 2026-06-02 17:16:07
+[2026-06-02T17:25:42] ======================================================================
+[2026-06-02T17:25:42] Observations loaded : 34 modules from observations/
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] Processing load : eCIB_Data_27_December_2025 — splits
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42] [Loader] Loaded 16 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_December_2025\splits
+[2026-06-02T17:25:42]   B        →      934 records
+[2026-06-02T17:25:42]   C_D      →    9,775 records
+[2026-06-02T17:25:42]   C_LC     →    8,712 records
+[2026-06-02T17:25:42]   C_LD     →    9,264 records
+[2026-06-02T17:25:42]   C_LW     →       10 records
+[2026-06-02T17:25:42]   C_OGC    →    3,751 records
+[2026-06-02T17:25:42]   C_OS     →    5,093 records
+[2026-06-02T17:25:42]   C_P      →    3,978 records
+[2026-06-02T17:25:42]   H        →        1 records
+[2026-06-02T17:25:42]   I_CB     →    1,468 records
+[2026-06-02T17:25:42]   I_EB     →  421,106 records
+[2026-06-02T17:25:42]   I_LC     →   64,185 records
+[2026-06-02T17:25:42]   I_LD     →  691,526 records
+[2026-06-02T17:25:42]   I_LW     →   25,559 records
+[2026-06-02T17:25:42]   I_P      →  589,754 records
+[2026-06-02T17:25:42]   I_SC     →  100,368 records
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] Processing load : eCIB_Data_27_August_2025 — splits
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42] [Loader] Loaded 15 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_August_2025\splits
+[2026-06-02T17:25:42]   B        →      883 records
+[2026-06-02T17:25:42]   C_D      →   10,063 records
+[2026-06-02T17:25:42]   C_LC     →   10,568 records
+[2026-06-02T17:25:42]   C_LD     →   10,873 records
+[2026-06-02T17:25:42]   C_OGC    →    3,718 records
+[2026-06-02T17:25:42]   C_OS     →    5,293 records
+[2026-06-02T17:25:42]   C_P      →    3,943 records
+[2026-06-02T17:25:42]   H        →        1 records
+[2026-06-02T17:25:42]   I_CB     →    1,411 records
+[2026-06-02T17:25:42]   I_EB     →  433,156 records
+[2026-06-02T17:25:42]   I_LC     →   60,399 records
+[2026-06-02T17:25:42]   I_LD     →  668,256 records
+[2026-06-02T17:25:42]   I_LW     →   22,909 records
+[2026-06-02T17:25:42]   I_P      →  572,386 records
+[2026-06-02T17:25:42]   I_SC     →  102,144 records
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] Processing load : eCIB_Data_27_November_2025 — splits
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42] [Loader] Loaded 15 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_November_2025\splits
+[2026-06-02T17:25:42]   B        →      908 records
+[2026-06-02T17:25:42]   C_D      →    9,730 records
+[2026-06-02T17:25:42]   C_LD     →    8,228 records
+[2026-06-02T17:25:42]   C_LW     →        4 records
+[2026-06-02T17:25:42]   C_OGC    →    2,305 records
+[2026-06-02T17:25:42]   C_OS     →    5,118 records
+[2026-06-02T17:25:42]   C_P      →    3,956 records
+[2026-06-02T17:25:42]   H        →        1 records
+[2026-06-02T17:25:42]   I_CB     →    1,487 records
+[2026-06-02T17:25:42]   I_EB     →  423,395 records
+[2026-06-02T17:25:42]   I_LC     →   62,248 records
+[2026-06-02T17:25:42]   I_LD     →  683,897 records
+[2026-06-02T17:25:42]   I_LW     →   23,888 records
+[2026-06-02T17:25:42]   I_P      →  585,669 records
+[2026-06-02T17:25:42]   I_SC     →  100,796 records
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] Processing load : eCIB_Data_27_October_2025 — splits
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42] [Loader] Loaded 16 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_October_2025\splits
+[2026-06-02T17:25:42]   B        →      907 records
+[2026-06-02T17:25:42]   C_D      →    9,870 records
+[2026-06-02T17:25:42]   C_LC     →   11,027 records
+[2026-06-02T17:25:42]   C_LD     →   11,350 records
+[2026-06-02T17:25:42]   C_LW     →        6 records
+[2026-06-02T17:25:42]   C_OGC    →    2,318 records
+[2026-06-02T17:25:42]   C_OS     →    5,171 records
+[2026-06-02T17:25:42]   C_P      →    4,045 records
+[2026-06-02T17:25:42]   H        →        1 records
+[2026-06-02T17:25:42]   I_CB     →    1,512 records
+[2026-06-02T17:25:42]   I_EB     →  427,109 records
+[2026-06-02T17:25:42]   I_LC     →   63,271 records
+[2026-06-02T17:25:42]   I_LD     →  680,883 records
+[2026-06-02T17:25:42]   I_LW     →   24,174 records
+[2026-06-02T17:25:42]   I_P      →  582,402 records
+[2026-06-02T17:25:42]   I_SC     →  101,107 records
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] Processing load : eCIB_Data_27_September_2025 — splits
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42] [Loader] Loaded 16 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_September_2025\splits
+[2026-06-02T17:25:42]   B        →      895 records
+[2026-06-02T17:25:42]   C_D      →    9,971 records
+[2026-06-02T17:25:42]   C_LC     →   10,837 records
+[2026-06-02T17:25:42]   C_LD     →   12,096 records
+[2026-06-02T17:25:42]   C_LW     →        2 records
+[2026-06-02T17:25:42]   C_OGC    →    2,367 records
+[2026-06-02T17:25:42]   C_OS     →    5,247 records
+[2026-06-02T17:25:42]   C_P      →    4,010 records
+[2026-06-02T17:25:42]   H        →        1 records
+[2026-06-02T17:25:42]   I_CB     →    1,488 records
+[2026-06-02T17:25:42]   I_EB     →  430,565 records
+[2026-06-02T17:25:42]   I_LC     →   61,814 records
+[2026-06-02T17:25:42]   I_LD     →  678,410 records
+[2026-06-02T17:25:42]   I_LW     →   24,497 records
+[2026-06-02T17:25:42]   I_P      →  579,600 records
+[2026-06-02T17:25:42]   I_SC     →  101,776 records
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] Processing load : Revised_eCIB_Data_27_July_2025 — splits
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42] [Loader] Loaded 16 datasets from F:\ecib_audit_tool_latest\workspace\months\Revised_eCIB_Data_27_July_2025\splits
+[2026-06-02T17:25:42]   B        →      874 records
+[2026-06-02T17:25:42]   C_D      →   10,130 records
+[2026-06-02T17:25:42]   C_LC     →   10,133 records
+[2026-06-02T17:25:42]   C_LD     →   10,512 records
+[2026-06-02T17:25:42]   C_LW     →        1 records
+[2026-06-02T17:25:42]   C_OGC    →    3,807 records
+[2026-06-02T17:25:42]   C_OS     →    5,270 records
+[2026-06-02T17:25:42]   C_P      →    3,911 records
+[2026-06-02T17:25:42]   H        →        1 records
+[2026-06-02T17:25:42]   I_CB     →    1,292 records
+[2026-06-02T17:25:42]   I_EB     →  434,438 records
+[2026-06-02T17:25:42]   I_LC     →   58,745 records
+[2026-06-02T17:25:42]   I_LD     →  690,974 records
+[2026-06-02T17:25:42]   I_LW     →   23,194 records
+[2026-06-02T17:25:42]   I_P      →  572,226 records
+[2026-06-02T17:25:42]   I_SC     →   98,788 records
+[2026-06-02T17:25:42]   FI_CODE : 27  |  AS_OF_DATE : 2025-12-31 00:00:00  |  VERSION : 2020-10-31
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] Running observations for : eCIB_Data_27_December_2025
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42]   Exceptions logged : 920,153
+[2026-06-02T17:25:42] Severity
+[2026-06-02T17:25:42] CRITICAL      2399
+[2026-06-02T17:25:42] HIGH        766330
+[2026-06-02T17:25:42] LOW           1680
+[2026-06-02T17:25:42] MEDIUM      149744
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] Running observations for : eCIB_Data_27_August_2025
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42]   Exceptions logged : 916,642
+[2026-06-02T17:25:42] Severity
+[2026-06-02T17:25:42] CRITICAL      2430
+[2026-06-02T17:25:42] HIGH        796453
+[2026-06-02T17:25:42] LOW           1392
+[2026-06-02T17:25:42] MEDIUM      116367
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] Running observations for : eCIB_Data_27_November_2025
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42]   Exceptions logged : 924,321
+[2026-06-02T17:25:42] Severity
+[2026-06-02T17:25:42] CRITICAL      2402
+[2026-06-02T17:25:42] HIGH        769328
+[2026-06-02T17:25:42] LOW           1583
+[2026-06-02T17:25:42] MEDIUM      151008
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] Running observations for : eCIB_Data_27_October_2025
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42]   Exceptions logged : 941,744
+[2026-06-02T17:25:42] Severity
+[2026-06-02T17:25:42] CRITICAL      2414
+[2026-06-02T17:25:42] HIGH        787021
+[2026-06-02T17:25:42] LOW           1510
+[2026-06-02T17:25:42] MEDIUM      150799
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] Running observations for : eCIB_Data_27_September_2025
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42]   Exceptions logged : 945,832
+[2026-06-02T17:25:42] Severity
+[2026-06-02T17:25:42] CRITICAL      2480
+[2026-06-02T17:25:42] HIGH        788606
+[2026-06-02T17:25:42] LOW           1438
+[2026-06-02T17:25:42] MEDIUM      153308
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] Running observations for : Revised_eCIB_Data_27_July_2025
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42]   Exceptions logged : 1,153,669
+[2026-06-02T17:25:42] Severity
+[2026-06-02T17:25:42] CRITICAL      2438
+[2026-06-02T17:25:42] HIGH        979730
+[2026-06-02T17:25:42] LOW           1338
+[2026-06-02T17:25:42] MEDIUM      170163
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] Running cross-month observations (6 months)
+[2026-06-02T17:25:42] ────────────────────────────────────────────────────────────
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42] [Export] Writing → F:\ecib_audit_tool_latest\reports\eCIB_Audit_Findings_20260602_171607.xlsx
+[2026-06-02T17:25:42] [Export] Writing per-observation CSVs → F:\ecib_audit_tool_latest\reports\eCIB_Audit_Findings_20260602_171607_DETAIL/
+[2026-06-02T17:25:42]   OBS-34                                        →          1 rows
+[2026-06-02T17:25:42]   Obs1-Restructuring                            →      1,906 rows
+[2026-06-02T17:25:42]   Obs10-Branch                                  →      1,830 rows
+[2026-06-02T17:25:42]   Obs11-BusinessType                            →     28,956 rows
+[2026-06-02T17:25:42]   Obs12-Employment                              →  2,393,680 rows
+[2026-06-02T17:25:42]   Obs13-LoanMaturityDate                        →     24,506 rows
+[2026-06-02T17:25:42]   Obs15-InterimUpdates                          →      9,735 rows
+[2026-06-02T17:25:42]   Obs17-DataValidation                          →    258,632 rows
+[2026-06-02T17:25:42]   Obs18-FutureDates-IP                          →         40 rows
+[2026-06-02T17:25:42]   Obs19-CoBorrowerDup                           →         72 rows
+[2026-06-02T17:25:42]   Obs2-Provisioning                             →    481,116 rows
+[2026-06-02T17:25:42]   Obs21-CNIC-Integrity                          →         92 rows
+[2026-06-02T17:25:42]   Obs23-Negative-Amounts                        →          5 rows
+[2026-06-02T17:25:42]   Obs25-Unsecured-Limit                         →    520,714 rows
+[2026-06-02T17:25:42]   Obs26-Date-Sequences                          →      5,156 rows
+[2026-06-02T17:25:42]   Obs28-Invalid-Codes                           →          1 rows
+[2026-06-02T17:25:42]   Obs29-WriteOff-Consistency                    →      2,638 rows
+[2026-06-02T17:25:42]   Obs3-Collateral                               →    234,033 rows
+[2026-06-02T17:25:42]   Obs30-Overdue-Buckets                         →     14,286 rows
+[2026-06-02T17:25:42]   Obs4-Limits                                   →    871,778 rows
+[2026-06-02T17:25:42]   Obs5-Classification                           →    873,732 rows
+[2026-06-02T17:25:42]   Obs6-DuplicateLoanAccNo                       →     47,904 rows
+[2026-06-02T17:25:42]   Obs7-WriteOff                                 →     31,435 rows
+[2026-06-02T17:25:42]   Obs8-CLC-Omission                             →          6 rows
+[2026-06-02T17:25:42]   Obs9-COS-Anomalies                            →        108 rows
+[2026-06-02T17:25:42] [Export] Complete → F:\ecib_audit_tool_latest\reports\eCIB_Audit_Findings_20260602_171607.xlsx
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42] ======================================================================
+[2026-06-02T17:25:42] COMBINED EXCEPTION SUMMARY
+[2026-06-02T17:25:42] ======================================================================
+[2026-06-02T17:25:42]                Observation                                                                       Obs_Label Severity   Count
+[2026-06-02T17:25:42]                     OBS-34                                                       Obs34-Cross-Month-Dropoff CRITICAL       1
+[2026-06-02T17:25:42]         Obs1-Restructuring                                              Repeated Restructuring Cross-Month     HIGH    1608
+[2026-06-02T17:25:42]         Obs1-Restructuring                                                          Repeated Restructuring     HIGH     298
+[2026-06-02T17:25:42]               Obs10-Branch                                                         10b-UAN as Branch Phone   MEDIUM    1776
+[2026-06-02T17:25:42]               Obs10-Branch                                                       10a-Zone-Address Mismatch     HIGH      54
+[2026-06-02T17:25:42]         Obs11-BusinessType                                              11-PvtLtd Name Wrong Business Type     HIGH   28956
+[2026-06-02T17:25:42]           Obs12-Employment                                               12a-EmployeeSince vs LOS Mismatch     HIGH 1767265
+[2026-06-02T17:25:42]           Obs12-Employment                                                         12b-Missing Designation   MEDIUM  625295
+[2026-06-02T17:25:42]           Obs12-Employment                                                           12b-Vague Designation   MEDIUM    1120
+[2026-06-02T17:25:42]     Obs13-LoanMaturityDate                                                        13-LoanDate=MaturityDate     HIGH   24399
+[2026-06-02T17:25:42]     Obs13-LoanMaturityDate                                                        13-MaturityDate<LoanDate     HIGH     107
+[2026-06-02T17:25:42]       Obs15-InterimUpdates                                              15-Possible Delayed Interim Update   MEDIUM    9732
+[2026-06-02T17:25:42]       Obs15-InterimUpdates                                            15-Paid-Full But DUE_SINCE Populated     HIGH       3
+[2026-06-02T17:25:42]       Obs17-DataValidation                                                    17-Zero Interest Rate (I_LD)   MEDIUM  245726
+[2026-06-02T17:25:42]       Obs17-DataValidation                                             17-Limit Statistical Outlier (I_LD)      LOW    8840
+[2026-06-02T17:25:42]       Obs17-DataValidation                                                    17-Zero Interest Rate (C_LD)   MEDIUM    3959
+[2026-06-02T17:25:42]       Obs17-DataValidation                                             17-Limit Statistical Outlier (C_LD)      LOW     101
+[2026-06-02T17:25:42]       Obs17-DataValidation                                                    17-Interest Rate >50% (I_LD)   MEDIUM       6
+[2026-06-02T17:25:42]       Obs18-FutureDates-IP                                                  18-UpdateDate<RelationshipDate   MEDIUM      40
+[2026-06-02T17:25:42]        Obs19-CoBorrowerDup                                                         19-Dup Co-Borrower CNIC   MEDIUM      36
+[2026-06-02T17:25:42]        Obs19-CoBorrowerDup                                                         19-Dup Co-Borrower Name   MEDIUM      36
+[2026-06-02T17:25:42]          Obs2-Provisioning                                                       2c-NPL No Provision (Ind)     HIGH  475197
+[2026-06-02T17:25:42]          Obs2-Provisioning                                                         2a-Prov>Principal (Ind)     HIGH    4009
+[2026-06-02T17:25:42]          Obs2-Provisioning                                                      2c-NPL No Provision (Corp)     HIGH    1330
+[2026-06-02T17:25:42]          Obs2-Provisioning                                               2b-Prov with Zero Principal (Ind)     HIGH     536
+[2026-06-02T17:25:42]          Obs2-Provisioning                                                        2a-Prov>Principal (Corp)     HIGH      44
+[2026-06-02T17:25:42]       Obs21-CNIC-Integrity                                                      21d-CNIC Missing Post-2005     HIGH      92
+[2026-06-02T17:25:42]     Obs23-Negative-Amounts                                                 23-Negative TOTAL_MARKUP_AMOUNT     HIGH       5
+[2026-06-02T17:25:42]      Obs25-Unsecured-Limit                                                     25-Unsecured Ind Limit>499K     HIGH  520617
+[2026-06-02T17:25:42]      Obs25-Unsecured-Limit                                                    25-Unsecured Corp Limit>499K     HIGH      97
+[2026-06-02T17:25:42]       Obs26-Date-Sequences                                                     26b-LoanDate<RelDate (I_LD)     HIGH    4884
+[2026-06-02T17:25:42]       Obs26-Date-Sequences                                                    26d-DueSince<LoanDate (I_LD)     HIGH     248
+[2026-06-02T17:25:42]       Obs26-Date-Sequences                                                    26d-DueSince<LoanDate (C_LD)     HIGH      24
+[2026-06-02T17:25:42]        Obs28-Invalid-Codes                                                    28-Invalid LOAN_CLASS (I_LD)     HIGH       1
+[2026-06-02T17:25:42] Obs29-WriteOff-Consistency                                                           29d-WO>10Years (I_LW)   MEDIUM    2448
+[2026-06-02T17:25:42] Obs29-WriteOff-Consistency                                                    29c-Recovery>WriteOff (I_LW)     HIGH     133
+[2026-06-02T17:25:42] Obs29-WriteOff-Consistency                                                         29e-Big WriteOff (I_LW)   MEDIUM      46
+[2026-06-02T17:25:42] Obs29-WriteOff-Consistency                                                    29c-Recovery>WriteOff (C_LW)     HIGH       8
+[2026-06-02T17:25:42] Obs29-WriteOff-Consistency                                                    29a-WO Date No Amount (I_LW)     HIGH       3
+[2026-06-02T17:25:42]            Obs3-Collateral     3b-Collateral Dropped (eCIB_Data_27_August_2025→eCIB_Data_27_December_2025)     HIGH   79734
+[2026-06-02T17:25:42]            Obs3-Collateral   3b-Collateral Dropped (eCIB_Data_27_October_2025→eCIB_Data_27_September_2025)     HIGH   61506
+[2026-06-02T17:25:42]            Obs3-Collateral 3b-Collateral Dropped (Revised_eCIB_Data_27_July_2025→eCIB_Data_27_August_2025)     HIGH   42888
+[2026-06-02T17:25:42]            Obs3-Collateral   3b-Collateral Dropped (eCIB_Data_27_December_2025→eCIB_Data_27_November_2025)     HIGH   27726
+[2026-06-02T17:25:42]            Obs3-Collateral    3b-Collateral Dropped (eCIB_Data_27_November_2025→eCIB_Data_27_October_2025)     HIGH   20142
+[2026-06-02T17:25:42]            Obs3-Collateral                                                        3a-Collateral=TotalLimit   MEDIUM    1169
+[2026-06-02T17:25:42]            Obs3-Collateral                                                         3a-Collateral<Principal     HIGH     852
+[2026-06-02T17:25:42]            Obs3-Collateral                                                        3a-Collateral<TotalLimit     HIGH      16
+[2026-06-02T17:25:42]      Obs30-Overdue-Buckets                                                   30a-Regular 90+ Overdue (Ind) CRITICAL   14049
+[2026-06-02T17:25:42]      Obs30-Overdue-Buckets                                                 30b-Regular 365+ Overdue (Corp) CRITICAL     237
+[2026-06-02T17:25:42]                Obs4-Limits          4b-Limit Dropped (eCIB_Data_27_August_2025→eCIB_Data_27_December_2025)     HIGH  221178
+[2026-06-02T17:25:42]                Obs4-Limits                                                        4c-Limit<Principal (Ind)     HIGH  186197
+[2026-06-02T17:25:42]                Obs4-Limits        4b-Limit Dropped (eCIB_Data_27_October_2025→eCIB_Data_27_September_2025)     HIGH  128946
+[2026-06-02T17:25:42]                Obs4-Limits        4b-Limit Dropped (eCIB_Data_27_December_2025→eCIB_Data_27_November_2025)     HIGH  120696
+[2026-06-02T17:25:42]                Obs4-Limits      4b-Limit Dropped (Revised_eCIB_Data_27_July_2025→eCIB_Data_27_August_2025)     HIGH  111882
+[2026-06-02T17:25:42]                Obs4-Limits         4b-Limit Dropped (eCIB_Data_27_November_2025→eCIB_Data_27_October_2025)     HIGH   91992
+[2026-06-02T17:25:42]                Obs4-Limits                                                       4c-Limit<Principal (Corp)     HIGH    7965
+[2026-06-02T17:25:42]                Obs4-Limits                                                                4a-Limit=1 (Ind)     HIGH    2922
+[2026-06-02T17:25:42]        Obs5-Classification                                                                5d-NPL Prov=0or1     HIGH  477411
+[2026-06-02T17:25:42]        Obs5-Classification                                                       5b-NPL No Overdue Amounts     HIGH  395671
+[2026-06-02T17:25:42]        Obs5-Classification                                                         5c-Provision on Regular     HIGH     374
+[2026-06-02T17:25:42]        Obs5-Classification                                                    5a-Regular with 365d Overdue CRITICAL     276
+[2026-06-02T17:25:42]    Obs6-DuplicateLoanAccNo                                                6-Same LoanAccNo Multi Borrowers     HIGH   47904
+[2026-06-02T17:25:42]              Obs7-WriteOff       7c-IND WO Dropped (eCIB_Data_27_December_2025→eCIB_Data_27_November_2025)     HIGH   13692
+[2026-06-02T17:25:42]              Obs7-WriteOff         7c-IND WO Dropped (eCIB_Data_27_August_2025→eCIB_Data_27_December_2025)     HIGH    8514
+[2026-06-02T17:25:42]              Obs7-WriteOff     7c-IND WO Dropped (Revised_eCIB_Data_27_July_2025→eCIB_Data_27_August_2025)     HIGH    4206
+[2026-06-02T17:25:42]              Obs7-WriteOff       7c-IND WO Dropped (eCIB_Data_27_October_2025→eCIB_Data_27_September_2025)     HIGH    2586
+[2026-06-02T17:25:42]              Obs7-WriteOff        7c-IND WO Dropped (eCIB_Data_27_November_2025→eCIB_Data_27_October_2025)     HIGH    2340
+[2026-06-02T17:25:42]              Obs7-WriteOff                                             7b-IND WO Multi-CNIC Same LoanAccNo     HIGH      73
+[2026-06-02T17:25:42]              Obs7-WriteOff                                                             7a-Corp WO Repeated     HIGH      24
+[2026-06-02T17:25:42]          Obs8-CLC-Omission                                               8-Secured Corp Loan No Collateral     HIGH       5
+[2026-06-02T17:25:42]          Obs8-CLC-Omission                                                             C_LC Dataset Absent CRITICAL       1
+[2026-06-02T17:25:42]         Obs9-COS-Anomalies                                                9b-Corporate Name in Father Name     HIGH     108
+[2026-06-02T17:25:42] 
+[2026-06-02T17:25:42] Total exceptions : 5,802,362
+[2026-06-02T17:25:42] Output           : F:\ecib_audit_tool_latest\reports\eCIB_Audit_Findings_20260602_171607.xlsx
+[2026-06-02T17:25:42] ======================================================================
+[2026-06-03T09:56:12] Splitting eCIB_Data_27_December_2025.csv
+[2026-06-03T09:56:22] Splitting eCIB_Data_27_August_2025.csv
+[2026-06-03T09:56:33] Splitting eCIB_Data_27_November_2025.csv
+[2026-06-03T09:56:43] Splitting eCIB_Data_27_October_2025.csv
+[2026-06-03T09:56:54] Splitting eCIB_Data_27_September_2025.csv
+[2026-06-03T09:57:05] Splitting Revised_eCIB_Data_27_July_2025.csv
+[2026-06-03T10:12:50] ======================================================================
+[2026-06-03T10:12:50] eCIB INTERNAL AUDIT ANALYTICS FRAMEWORK v2.0
+[2026-06-03T10:12:50] Run : 2026-06-03 09:57:28
+[2026-06-03T10:12:50] ======================================================================
+[2026-06-03T10:12:50] Observations loaded : 34 modules from observations/
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] Processing load : eCIB_Data_27_December_2025 — splits
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50] [Loader] Loaded 16 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_December_2025\splits
+[2026-06-03T10:12:50]   B        →      934 records
+[2026-06-03T10:12:50]   C_D      →    9,775 records
+[2026-06-03T10:12:50]   C_LC     →    8,712 records
+[2026-06-03T10:12:50]   C_LD     →    9,264 records
+[2026-06-03T10:12:50]   C_LW     →       10 records
+[2026-06-03T10:12:50]   C_OGC    →    3,751 records
+[2026-06-03T10:12:50]   C_OS     →    5,093 records
+[2026-06-03T10:12:50]   C_P      →    3,978 records
+[2026-06-03T10:12:50]   H        →        1 records
+[2026-06-03T10:12:50]   I_CB     →    1,468 records
+[2026-06-03T10:12:50]   I_EB     →  421,106 records
+[2026-06-03T10:12:50]   I_LC     →   64,185 records
+[2026-06-03T10:12:50]   I_LD     →  691,526 records
+[2026-06-03T10:12:50]   I_LW     →   25,559 records
+[2026-06-03T10:12:50]   I_P      →  589,754 records
+[2026-06-03T10:12:50]   I_SC     →  100,368 records
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] Processing load : eCIB_Data_27_August_2025 — splits
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50] [Loader] Loaded 15 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_August_2025\splits
+[2026-06-03T10:12:50]   B        →      883 records
+[2026-06-03T10:12:50]   C_D      →   10,063 records
+[2026-06-03T10:12:50]   C_LC     →   10,568 records
+[2026-06-03T10:12:50]   C_LD     →   10,873 records
+[2026-06-03T10:12:50]   C_OGC    →    3,718 records
+[2026-06-03T10:12:50]   C_OS     →    5,293 records
+[2026-06-03T10:12:50]   C_P      →    3,943 records
+[2026-06-03T10:12:50]   H        →        1 records
+[2026-06-03T10:12:50]   I_CB     →    1,411 records
+[2026-06-03T10:12:50]   I_EB     →  433,156 records
+[2026-06-03T10:12:50]   I_LC     →   60,399 records
+[2026-06-03T10:12:50]   I_LD     →  668,256 records
+[2026-06-03T10:12:50]   I_LW     →   22,909 records
+[2026-06-03T10:12:50]   I_P      →  572,386 records
+[2026-06-03T10:12:50]   I_SC     →  102,144 records
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] Processing load : eCIB_Data_27_November_2025 — splits
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50] [Loader] Loaded 15 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_November_2025\splits
+[2026-06-03T10:12:50]   B        →      908 records
+[2026-06-03T10:12:50]   C_D      →    9,730 records
+[2026-06-03T10:12:50]   C_LD     →    8,228 records
+[2026-06-03T10:12:50]   C_LW     →        4 records
+[2026-06-03T10:12:50]   C_OGC    →    2,305 records
+[2026-06-03T10:12:50]   C_OS     →    5,118 records
+[2026-06-03T10:12:50]   C_P      →    3,956 records
+[2026-06-03T10:12:50]   H        →        1 records
+[2026-06-03T10:12:50]   I_CB     →    1,487 records
+[2026-06-03T10:12:50]   I_EB     →  423,395 records
+[2026-06-03T10:12:50]   I_LC     →   62,248 records
+[2026-06-03T10:12:50]   I_LD     →  683,897 records
+[2026-06-03T10:12:50]   I_LW     →   23,888 records
+[2026-06-03T10:12:50]   I_P      →  585,669 records
+[2026-06-03T10:12:50]   I_SC     →  100,796 records
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] Processing load : eCIB_Data_27_October_2025 — splits
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50] [Loader] Loaded 16 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_October_2025\splits
+[2026-06-03T10:12:50]   B        →      907 records
+[2026-06-03T10:12:50]   C_D      →    9,870 records
+[2026-06-03T10:12:50]   C_LC     →   11,027 records
+[2026-06-03T10:12:50]   C_LD     →   11,350 records
+[2026-06-03T10:12:50]   C_LW     →        6 records
+[2026-06-03T10:12:50]   C_OGC    →    2,318 records
+[2026-06-03T10:12:50]   C_OS     →    5,171 records
+[2026-06-03T10:12:50]   C_P      →    4,045 records
+[2026-06-03T10:12:50]   H        →        1 records
+[2026-06-03T10:12:50]   I_CB     →    1,512 records
+[2026-06-03T10:12:50]   I_EB     →  427,109 records
+[2026-06-03T10:12:50]   I_LC     →   63,271 records
+[2026-06-03T10:12:50]   I_LD     →  680,883 records
+[2026-06-03T10:12:50]   I_LW     →   24,174 records
+[2026-06-03T10:12:50]   I_P      →  582,402 records
+[2026-06-03T10:12:50]   I_SC     →  101,107 records
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] Processing load : eCIB_Data_27_September_2025 — splits
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50] [Loader] Loaded 16 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_September_2025\splits
+[2026-06-03T10:12:50]   B        →      895 records
+[2026-06-03T10:12:50]   C_D      →    9,971 records
+[2026-06-03T10:12:50]   C_LC     →   10,837 records
+[2026-06-03T10:12:50]   C_LD     →   12,096 records
+[2026-06-03T10:12:50]   C_LW     →        2 records
+[2026-06-03T10:12:50]   C_OGC    →    2,367 records
+[2026-06-03T10:12:50]   C_OS     →    5,247 records
+[2026-06-03T10:12:50]   C_P      →    4,010 records
+[2026-06-03T10:12:50]   H        →        1 records
+[2026-06-03T10:12:50]   I_CB     →    1,488 records
+[2026-06-03T10:12:50]   I_EB     →  430,565 records
+[2026-06-03T10:12:50]   I_LC     →   61,814 records
+[2026-06-03T10:12:50]   I_LD     →  678,410 records
+[2026-06-03T10:12:50]   I_LW     →   24,497 records
+[2026-06-03T10:12:50]   I_P      →  579,600 records
+[2026-06-03T10:12:50]   I_SC     →  101,776 records
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] Processing load : Revised_eCIB_Data_27_July_2025 — splits
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50] [Loader] Loaded 16 datasets from F:\ecib_audit_tool_latest\workspace\months\Revised_eCIB_Data_27_July_2025\splits
+[2026-06-03T10:12:50]   B        →      874 records
+[2026-06-03T10:12:50]   C_D      →   10,130 records
+[2026-06-03T10:12:50]   C_LC     →   10,133 records
+[2026-06-03T10:12:50]   C_LD     →   10,512 records
+[2026-06-03T10:12:50]   C_LW     →        1 records
+[2026-06-03T10:12:50]   C_OGC    →    3,807 records
+[2026-06-03T10:12:50]   C_OS     →    5,270 records
+[2026-06-03T10:12:50]   C_P      →    3,911 records
+[2026-06-03T10:12:50]   H        →        1 records
+[2026-06-03T10:12:50]   I_CB     →    1,292 records
+[2026-06-03T10:12:50]   I_EB     →  434,438 records
+[2026-06-03T10:12:50]   I_LC     →   58,745 records
+[2026-06-03T10:12:50]   I_LD     →  690,974 records
+[2026-06-03T10:12:50]   I_LW     →   23,194 records
+[2026-06-03T10:12:50]   I_P      →  572,226 records
+[2026-06-03T10:12:50]   I_SC     →   98,788 records
+[2026-06-03T10:12:50]   FI_CODE : 27  |  AS_OF_DATE : 2025-12-31 00:00:00  |  VERSION : 2020-10-31
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] Running observations for : eCIB_Data_27_December_2025
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50]   Exceptions logged : 920,151
+[2026-06-03T10:12:50] Severity
+[2026-06-03T10:12:50] CRITICAL      2399
+[2026-06-03T10:12:50] HIGH        766328
+[2026-06-03T10:12:50] LOW           1680
+[2026-06-03T10:12:50] MEDIUM      149744
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] Running observations for : eCIB_Data_27_August_2025
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50]   Exceptions logged : 916,638
+[2026-06-03T10:12:50] Severity
+[2026-06-03T10:12:50] CRITICAL      2430
+[2026-06-03T10:12:50] HIGH        796449
+[2026-06-03T10:12:50] LOW           1392
+[2026-06-03T10:12:50] MEDIUM      116367
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] Running observations for : eCIB_Data_27_November_2025
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50]   Exceptions logged : 924,319
+[2026-06-03T10:12:50] Severity
+[2026-06-03T10:12:50] CRITICAL      2402
+[2026-06-03T10:12:50] HIGH        769326
+[2026-06-03T10:12:50] LOW           1583
+[2026-06-03T10:12:50] MEDIUM      151008
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] Running observations for : eCIB_Data_27_October_2025
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50]   Exceptions logged : 941,742
+[2026-06-03T10:12:50] Severity
+[2026-06-03T10:12:50] CRITICAL      2414
+[2026-06-03T10:12:50] HIGH        787019
+[2026-06-03T10:12:50] LOW           1510
+[2026-06-03T10:12:50] MEDIUM      150799
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] Running observations for : eCIB_Data_27_September_2025
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50]   Exceptions logged : 945,830
+[2026-06-03T10:12:50] Severity
+[2026-06-03T10:12:50] CRITICAL      2480
+[2026-06-03T10:12:50] HIGH        788604
+[2026-06-03T10:12:50] LOW           1438
+[2026-06-03T10:12:50] MEDIUM      153308
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] Running observations for : Revised_eCIB_Data_27_July_2025
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50]   Exceptions logged : 1,153,662
+[2026-06-03T10:12:50] Severity
+[2026-06-03T10:12:50] CRITICAL      2438
+[2026-06-03T10:12:50] HIGH        979723
+[2026-06-03T10:12:50] LOW           1338
+[2026-06-03T10:12:50] MEDIUM      170163
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] Running cross-month observations (6 months)
+[2026-06-03T10:12:50] ────────────────────────────────────────────────────────────
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50] [Export] Writing → F:\ecib_audit_tool_latest\reports\eCIB_Audit_Findings_20260603_095728.xlsx
+[2026-06-03T10:12:50] [Export] Writing per-observation CSVs → F:\ecib_audit_tool_latest\reports\eCIB_Audit_Findings_20260603_095728_DETAIL/
+[2026-06-03T10:12:50]   Obs1-Restructuring                            →      1,906 rows
+[2026-06-03T10:12:50]   Obs10-Branch                                  →      1,830 rows
+[2026-06-03T10:12:50]   Obs11-BusinessType                            →     28,956 rows
+[2026-06-03T10:12:50]   Obs12-Employment                              →  2,393,661 rows
+[2026-06-03T10:12:50]   Obs13-LoanMaturityDate                        →     24,506 rows
+[2026-06-03T10:12:50]   Obs15-InterimUpdates                          →      9,735 rows
+[2026-06-03T10:12:50]   Obs17-DataValidation                          →    258,632 rows
+[2026-06-03T10:12:50]   Obs18-FutureDates-IP                          →         40 rows
+[2026-06-03T10:12:50]   Obs19-CoBorrowerDup                           →         72 rows
+[2026-06-03T10:12:50]   Obs2-Provisioning                             →    481,116 rows
+[2026-06-03T10:12:50]   Obs21-CNIC-Integrity                          →         92 rows
+[2026-06-03T10:12:50]   Obs23-Negative-Amounts                        →          5 rows
+[2026-06-03T10:12:50]   Obs25-Unsecured-Limit                         →    520,714 rows
+[2026-06-03T10:12:50]   Obs26-Date-Sequences                          →      5,156 rows
+[2026-06-03T10:12:50]   Obs28-Invalid-Codes                           →          1 rows
+[2026-06-03T10:12:50]   Obs29-WriteOff-Consistency                    →      2,638 rows
+[2026-06-03T10:12:50]   Obs3-Collateral                               →    234,033 rows
+[2026-06-03T10:12:50]   Obs30-Overdue-Buckets                         →     14,286 rows
+[2026-06-03T10:12:50]   Obs34-Cross-Month-DropOff                     →     10,000 rows
+[2026-06-03T10:12:50]   Obs4-Limits                                   →    871,778 rows
+[2026-06-03T10:12:50]   Obs5-Classification                           →    873,732 rows
+[2026-06-03T10:12:50]   Obs6-DuplicateLoanAccNo                       →     47,904 rows
+[2026-06-03T10:12:50]   Obs7-WriteOff                                 →     31,435 rows
+[2026-06-03T10:12:50]   Obs8-CLC-Omission                             →          6 rows
+[2026-06-03T10:12:50]   Obs9-COS-Anomalies                            →        108 rows
+[2026-06-03T10:12:50] [Export] Complete → F:\ecib_audit_tool_latest\reports\eCIB_Audit_Findings_20260603_095728.xlsx
+[2026-06-03T10:12:50] 
+[2026-06-03T10:12:50] ======================================================================
+[2026-06-03T10:12:50] COMBINED EXCEPTION SUMMARY
+[2026-06-03T10:12:50] ======================================================================
+[2026-06-03T10:12:50]                Observation                                                                       Obs_Label Severity   Count
+[2026-06-03T10:12:50]         Obs1-Restructuring                                              Repeated Restructuring Cross-Month     HIGH    1608
+[2026-06-03T10:12:50]         Obs1-Restructuring                                                          Repeated Restructuring     HIGH     298
+[2026-06-03T10:12:50]               Obs10-Branch                                                         10b-UAN as Branch Phone   MEDIUM    1776
+[2026-06-03T10:12:50]               Obs10-Branch                                                       10a-Zone-Address Mismatch     HIGH      54
+[2026-06-03T10:12:50]         Obs11-BusinessType                                              11-PvtLtd Name Wrong Business Type     HIGH   28956
+[2026-06-03T10:12:50]           Obs12-Employment                                               12a-EmployeeSince vs LOS Mismatch     HIGH 1767246
+[2026-06-03T10:12:50]           Obs12-Employment                                                         12b-Missing Designation   MEDIUM  625295
+[2026-06-03T10:12:50]           Obs12-Employment                                                           12b-Vague Designation   MEDIUM    1120
+[2026-06-03T10:12:50]     Obs13-LoanMaturityDate                                                        13-LoanDate=MaturityDate     HIGH   24399
+[2026-06-03T10:12:50]     Obs13-LoanMaturityDate                                                        13-MaturityDate<LoanDate     HIGH     107
+[2026-06-03T10:12:50]       Obs15-InterimUpdates                                              15-Possible Delayed Interim Update   MEDIUM    9732
+[2026-06-03T10:12:50]       Obs15-InterimUpdates                                            15-Paid-Full But DUE_SINCE Populated     HIGH       3
+[2026-06-03T10:12:50]       Obs17-DataValidation                                                    17-Zero Interest Rate (I_LD)   MEDIUM  245726
+[2026-06-03T10:12:50]       Obs17-DataValidation                                             17-Limit Statistical Outlier (I_LD)      LOW    8840
+[2026-06-03T10:12:50]       Obs17-DataValidation                                                    17-Zero Interest Rate (C_LD)   MEDIUM    3959
+[2026-06-03T10:12:50]       Obs17-DataValidation                                             17-Limit Statistical Outlier (C_LD)      LOW     101
+[2026-06-03T10:12:50]       Obs17-DataValidation                                                    17-Interest Rate >50% (I_LD)   MEDIUM       6
+[2026-06-03T10:12:51]       Obs18-FutureDates-IP                                                  18-UpdateDate<RelationshipDate   MEDIUM      40
+[2026-06-03T10:12:51]        Obs19-CoBorrowerDup                                                         19-Dup Co-Borrower CNIC   MEDIUM      36
+[2026-06-03T10:12:51]        Obs19-CoBorrowerDup                                                         19-Dup Co-Borrower Name   MEDIUM      36
+[2026-06-03T10:12:51]          Obs2-Provisioning                                                       2c-NPL No Provision (Ind)     HIGH  475197
+[2026-06-03T10:12:51]          Obs2-Provisioning                                                         2a-Prov>Principal (Ind)     HIGH    4009
+[2026-06-03T10:12:51]          Obs2-Provisioning                                                      2c-NPL No Provision (Corp)     HIGH    1330
+[2026-06-03T10:12:51]          Obs2-Provisioning                                               2b-Prov with Zero Principal (Ind)     HIGH     536
+[2026-06-03T10:12:51]          Obs2-Provisioning                                                        2a-Prov>Principal (Corp)     HIGH      44
+[2026-06-03T10:12:51]       Obs21-CNIC-Integrity                                                      21d-CNIC Missing Post-2005     HIGH      92
+[2026-06-03T10:12:51]     Obs23-Negative-Amounts                                                 23-Negative TOTAL_MARKUP_AMOUNT     HIGH       5
+[2026-06-03T10:12:51]      Obs25-Unsecured-Limit                                                     25-Unsecured Ind Limit>499K     HIGH  520617
+[2026-06-03T10:12:51]      Obs25-Unsecured-Limit                                                    25-Unsecured Corp Limit>499K     HIGH      97
+[2026-06-03T10:12:51]       Obs26-Date-Sequences                                                     26b-LoanDate<RelDate (I_LD)     HIGH    4884
+[2026-06-03T10:12:51]       Obs26-Date-Sequences                                                    26d-DueSince<LoanDate (I_LD)     HIGH     248
+[2026-06-03T10:12:51]       Obs26-Date-Sequences                                                    26d-DueSince<LoanDate (C_LD)     HIGH      24
+[2026-06-03T10:12:51]        Obs28-Invalid-Codes                                                    28-Invalid LOAN_CLASS (I_LD)     HIGH       1
+[2026-06-03T10:12:51] Obs29-WriteOff-Consistency                                                           29d-WO>10Years (I_LW)   MEDIUM    2448
+[2026-06-03T10:12:51] Obs29-WriteOff-Consistency                                                    29c-Recovery>WriteOff (I_LW)     HIGH     133
+[2026-06-03T10:12:51] Obs29-WriteOff-Consistency                                                         29e-Big WriteOff (I_LW)   MEDIUM      46
+[2026-06-03T10:12:51] Obs29-WriteOff-Consistency                                                    29c-Recovery>WriteOff (C_LW)     HIGH       8
+[2026-06-03T10:12:51] Obs29-WriteOff-Consistency                                                    29a-WO Date No Amount (I_LW)     HIGH       3
+[2026-06-03T10:12:51]            Obs3-Collateral     3b-Collateral Dropped (eCIB_Data_27_August_2025→eCIB_Data_27_December_2025)     HIGH   79734
+[2026-06-03T10:12:51]            Obs3-Collateral   3b-Collateral Dropped (eCIB_Data_27_October_2025→eCIB_Data_27_September_2025)     HIGH   61506
+[2026-06-03T10:12:51]            Obs3-Collateral 3b-Collateral Dropped (Revised_eCIB_Data_27_July_2025→eCIB_Data_27_August_2025)     HIGH   42888
+[2026-06-03T10:12:51]            Obs3-Collateral   3b-Collateral Dropped (eCIB_Data_27_December_2025→eCIB_Data_27_November_2025)     HIGH   27726
+[2026-06-03T10:12:51]            Obs3-Collateral    3b-Collateral Dropped (eCIB_Data_27_November_2025→eCIB_Data_27_October_2025)     HIGH   20142
+[2026-06-03T10:12:51]            Obs3-Collateral                                                        3a-Collateral=TotalLimit   MEDIUM    1169
+[2026-06-03T10:12:51]            Obs3-Collateral                                                         3a-Collateral<Principal     HIGH     852
+[2026-06-03T10:12:51]            Obs3-Collateral                                                        3a-Collateral<TotalLimit     HIGH      16
+[2026-06-03T10:12:51]      Obs30-Overdue-Buckets                                                   30a-Regular 90+ Overdue (Ind) CRITICAL   14049
+[2026-06-03T10:12:51]      Obs30-Overdue-Buckets                                                 30b-Regular 365+ Overdue (Corp) CRITICAL     237
+[2026-06-03T10:12:51]  Obs34-Cross-Month-DropOff  34-Loan DropOff (C_LD Revised_eCIB_Data_27_July_2025→eCIB_Data_27_August_2025)   MEDIUM    1000
+[2026-06-03T10:12:51]  Obs34-Cross-Month-DropOff      34-Loan DropOff (C_LD eCIB_Data_27_August_2025→eCIB_Data_27_December_2025)   MEDIUM    1000
+[2026-06-03T10:12:51]  Obs34-Cross-Month-DropOff    34-Loan DropOff (C_LD eCIB_Data_27_December_2025→eCIB_Data_27_November_2025)   MEDIUM    1000
+[2026-06-03T10:12:51]  Obs34-Cross-Month-DropOff     34-Loan DropOff (C_LD eCIB_Data_27_November_2025→eCIB_Data_27_October_2025)   MEDIUM    1000
+[2026-06-03T10:12:51]  Obs34-Cross-Month-DropOff    34-Loan DropOff (C_LD eCIB_Data_27_October_2025→eCIB_Data_27_September_2025)   MEDIUM    1000
+[2026-06-03T10:12:51]  Obs34-Cross-Month-DropOff  34-Loan DropOff (I_LD Revised_eCIB_Data_27_July_2025→eCIB_Data_27_August_2025)   MEDIUM    1000
+[2026-06-03T10:12:51]  Obs34-Cross-Month-DropOff      34-Loan DropOff (I_LD eCIB_Data_27_August_2025→eCIB_Data_27_December_2025)   MEDIUM    1000
+[2026-06-03T10:12:51]  Obs34-Cross-Month-DropOff    34-Loan DropOff (I_LD eCIB_Data_27_December_2025→eCIB_Data_27_November_2025)   MEDIUM    1000
+[2026-06-03T10:12:51]  Obs34-Cross-Month-DropOff     34-Loan DropOff (I_LD eCIB_Data_27_November_2025→eCIB_Data_27_October_2025)   MEDIUM    1000
+[2026-06-03T10:12:51]  Obs34-Cross-Month-DropOff    34-Loan DropOff (I_LD eCIB_Data_27_October_2025→eCIB_Data_27_September_2025)   MEDIUM    1000
+[2026-06-03T10:12:51]                Obs4-Limits          4b-Limit Dropped (eCIB_Data_27_August_2025→eCIB_Data_27_December_2025)     HIGH  221178
+[2026-06-03T10:12:51]                Obs4-Limits                                                        4c-Limit<Principal (Ind)     HIGH  186197
+[2026-06-03T10:12:51]                Obs4-Limits        4b-Limit Dropped (eCIB_Data_27_October_2025→eCIB_Data_27_September_2025)     HIGH  128946
+[2026-06-03T10:12:51]                Obs4-Limits        4b-Limit Dropped (eCIB_Data_27_December_2025→eCIB_Data_27_November_2025)     HIGH  120696
+[2026-06-03T10:12:51]                Obs4-Limits      4b-Limit Dropped (Revised_eCIB_Data_27_July_2025→eCIB_Data_27_August_2025)     HIGH  111882
+[2026-06-03T10:12:51]                Obs4-Limits         4b-Limit Dropped (eCIB_Data_27_November_2025→eCIB_Data_27_October_2025)     HIGH   91992
+[2026-06-03T10:12:51]                Obs4-Limits                                                       4c-Limit<Principal (Corp)     HIGH    7965
+[2026-06-03T10:12:51]                Obs4-Limits                                                                4a-Limit=1 (Ind)     HIGH    2922
+[2026-06-03T10:12:51]        Obs5-Classification                                                                5d-NPL Prov=0or1     HIGH  477411
+[2026-06-03T10:12:51]        Obs5-Classification                                                       5b-NPL No Overdue Amounts     HIGH  395671
+[2026-06-03T10:12:51]        Obs5-Classification                                                         5c-Provision on Regular     HIGH     374
+[2026-06-03T10:12:51]        Obs5-Classification                                                    5a-Regular with 365d Overdue CRITICAL     276
+[2026-06-03T10:12:51]    Obs6-DuplicateLoanAccNo                                                6-Same LoanAccNo Multi Borrowers     HIGH   47904
+[2026-06-03T10:12:51]              Obs7-WriteOff       7c-IND WO Dropped (eCIB_Data_27_December_2025→eCIB_Data_27_November_2025)     HIGH   13692
+[2026-06-03T10:12:51]              Obs7-WriteOff         7c-IND WO Dropped (eCIB_Data_27_August_2025→eCIB_Data_27_December_2025)     HIGH    8514
+[2026-06-03T10:12:51]              Obs7-WriteOff     7c-IND WO Dropped (Revised_eCIB_Data_27_July_2025→eCIB_Data_27_August_2025)     HIGH    4206
+[2026-06-03T10:12:51]              Obs7-WriteOff       7c-IND WO Dropped (eCIB_Data_27_October_2025→eCIB_Data_27_September_2025)     HIGH    2586
+[2026-06-03T10:12:51]              Obs7-WriteOff        7c-IND WO Dropped (eCIB_Data_27_November_2025→eCIB_Data_27_October_2025)     HIGH    2340
+[2026-06-03T10:12:51]              Obs7-WriteOff                                             7b-IND WO Multi-CNIC Same LoanAccNo     HIGH      73
+[2026-06-03T10:12:51]              Obs7-WriteOff                                                             7a-Corp WO Repeated     HIGH      24
+[2026-06-03T10:12:51]          Obs8-CLC-Omission                                               8-Secured Corp Loan No Collateral     HIGH       5
+[2026-06-03T10:12:51]          Obs8-CLC-Omission                                                             C_LC Dataset Absent CRITICAL       1
+[2026-06-03T10:12:51]         Obs9-COS-Anomalies                                                9b-Corporate Name in Father Name     HIGH     108
+[2026-06-03T10:12:51] 
+[2026-06-03T10:12:51] Total exceptions : 5,812,342
+[2026-06-03T10:12:51] Output           : F:\ecib_audit_tool_latest\reports\eCIB_Audit_Findings_20260603_095728.xlsx
+[2026-06-03T10:12:51] ======================================================================
+[2026-06-09T11:58:46] Splitting eCIB_Data_27_December_2025.csv
+[2026-06-09T12:01:43] Splitting eCIB_Data_27_December_2025.csv
+[2026-06-09T12:01:47] Splitting eCIB_Data_27_August_2025.csv
+[2026-06-09T12:01:50] Splitting eCIB_Data_27_November_2025.csv
+[2026-06-09T12:01:54] Splitting eCIB_Data_27_October_2025.csv
+[2026-06-09T12:01:57] Splitting eCIB_Data_27_September_2025.csv
+[2026-06-09T12:02:00] Splitting Revised_eCIB_Data_27_July_2025.csv
+[2026-06-09T12:12:27] ======================================================================
+[2026-06-09T12:12:27] eCIB INTERNAL AUDIT ANALYTICS FRAMEWORK v2.0
+[2026-06-09T12:12:27] Run : 2026-06-09 12:02:38
+[2026-06-09T12:12:27] ======================================================================
+[2026-06-09T12:12:27] Observations loaded : 34 modules from observations/
+[2026-06-09T12:12:27] 
+[2026-06-09T12:12:27] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:27] Processing load : eCIB_Data_27_December_2025 — splits
+[2026-06-09T12:12:27] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:27] 
+[2026-06-09T12:12:27] [Loader] Loaded 16 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_December_2025\splits
+[2026-06-09T12:12:27]   B        →      934 records
+[2026-06-09T12:12:27]   C_D      →    9,775 records
+[2026-06-09T12:12:27]   C_LC     →    8,712 records
+[2026-06-09T12:12:27]   C_LD     →    9,264 records
+[2026-06-09T12:12:27]   C_LW     →       10 records
+[2026-06-09T12:12:27]   C_OGC    →    3,751 records
+[2026-06-09T12:12:27]   C_OS     →    5,093 records
+[2026-06-09T12:12:27]   C_P      →    3,978 records
+[2026-06-09T12:12:27]   H        →        1 records
+[2026-06-09T12:12:27]   I_CB     →    1,468 records
+[2026-06-09T12:12:27]   I_EB     →  421,106 records
+[2026-06-09T12:12:27]   I_LC     →   64,185 records
+[2026-06-09T12:12:27]   I_LD     →  691,526 records
+[2026-06-09T12:12:27]   I_LW     →   25,559 records
+[2026-06-09T12:12:27]   I_P      →  589,754 records
+[2026-06-09T12:12:27]   I_SC     →  100,368 records
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:28] Processing load : eCIB_Data_27_August_2025 — splits
+[2026-06-09T12:12:28] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28] [Loader] Loaded 15 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_August_2025\splits
+[2026-06-09T12:12:28]   B        →      883 records
+[2026-06-09T12:12:28]   C_D      →   10,063 records
+[2026-06-09T12:12:28]   C_LC     →   10,568 records
+[2026-06-09T12:12:28]   C_LD     →   10,873 records
+[2026-06-09T12:12:28]   C_OGC    →    3,718 records
+[2026-06-09T12:12:28]   C_OS     →    5,293 records
+[2026-06-09T12:12:28]   C_P      →    3,943 records
+[2026-06-09T12:12:28]   H        →        1 records
+[2026-06-09T12:12:28]   I_CB     →    1,411 records
+[2026-06-09T12:12:28]   I_EB     →  433,156 records
+[2026-06-09T12:12:28]   I_LC     →   60,399 records
+[2026-06-09T12:12:28]   I_LD     →  668,256 records
+[2026-06-09T12:12:28]   I_LW     →   22,909 records
+[2026-06-09T12:12:28]   I_P      →  572,386 records
+[2026-06-09T12:12:28]   I_SC     →  102,144 records
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:28] Processing load : eCIB_Data_27_November_2025 — splits
+[2026-06-09T12:12:28] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28] [Loader] Loaded 15 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_November_2025\splits
+[2026-06-09T12:12:28]   B        →      908 records
+[2026-06-09T12:12:28]   C_D      →    9,730 records
+[2026-06-09T12:12:28]   C_LD     →    8,228 records
+[2026-06-09T12:12:28]   C_LW     →        4 records
+[2026-06-09T12:12:28]   C_OGC    →    2,305 records
+[2026-06-09T12:12:28]   C_OS     →    5,118 records
+[2026-06-09T12:12:28]   C_P      →    3,956 records
+[2026-06-09T12:12:28]   H        →        1 records
+[2026-06-09T12:12:28]   I_CB     →    1,487 records
+[2026-06-09T12:12:28]   I_EB     →  423,395 records
+[2026-06-09T12:12:28]   I_LC     →   62,248 records
+[2026-06-09T12:12:28]   I_LD     →  683,897 records
+[2026-06-09T12:12:28]   I_LW     →   23,888 records
+[2026-06-09T12:12:28]   I_P      →  585,669 records
+[2026-06-09T12:12:28]   I_SC     →  100,796 records
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:28] Processing load : eCIB_Data_27_October_2025 — splits
+[2026-06-09T12:12:28] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28] [Loader] Loaded 16 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_October_2025\splits
+[2026-06-09T12:12:28]   B        →      907 records
+[2026-06-09T12:12:28]   C_D      →    9,870 records
+[2026-06-09T12:12:28]   C_LC     →   11,027 records
+[2026-06-09T12:12:28]   C_LD     →   11,350 records
+[2026-06-09T12:12:28]   C_LW     →        6 records
+[2026-06-09T12:12:28]   C_OGC    →    2,318 records
+[2026-06-09T12:12:28]   C_OS     →    5,171 records
+[2026-06-09T12:12:28]   C_P      →    4,045 records
+[2026-06-09T12:12:28]   H        →        1 records
+[2026-06-09T12:12:28]   I_CB     →    1,512 records
+[2026-06-09T12:12:28]   I_EB     →  427,109 records
+[2026-06-09T12:12:28]   I_LC     →   63,271 records
+[2026-06-09T12:12:28]   I_LD     →  680,883 records
+[2026-06-09T12:12:28]   I_LW     →   24,174 records
+[2026-06-09T12:12:28]   I_P      →  582,402 records
+[2026-06-09T12:12:28]   I_SC     →  101,107 records
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:28] Processing load : eCIB_Data_27_September_2025 — splits
+[2026-06-09T12:12:28] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28] [Loader] Loaded 16 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_September_2025\splits
+[2026-06-09T12:12:28]   B        →      895 records
+[2026-06-09T12:12:28]   C_D      →    9,971 records
+[2026-06-09T12:12:28]   C_LC     →   10,837 records
+[2026-06-09T12:12:28]   C_LD     →   12,096 records
+[2026-06-09T12:12:28]   C_LW     →        2 records
+[2026-06-09T12:12:28]   C_OGC    →    2,367 records
+[2026-06-09T12:12:28]   C_OS     →    5,247 records
+[2026-06-09T12:12:28]   C_P      →    4,010 records
+[2026-06-09T12:12:28]   H        →        1 records
+[2026-06-09T12:12:28]   I_CB     →    1,488 records
+[2026-06-09T12:12:28]   I_EB     →  430,565 records
+[2026-06-09T12:12:28]   I_LC     →   61,814 records
+[2026-06-09T12:12:28]   I_LD     →  678,410 records
+[2026-06-09T12:12:28]   I_LW     →   24,497 records
+[2026-06-09T12:12:28]   I_P      →  579,600 records
+[2026-06-09T12:12:28]   I_SC     →  101,776 records
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:28] Processing load : Revised_eCIB_Data_27_July_2025 — splits
+[2026-06-09T12:12:28] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28] [Loader] Loaded 16 datasets from F:\ecib_audit_tool_latest\workspace\months\Revised_eCIB_Data_27_July_2025\splits
+[2026-06-09T12:12:28]   B        →      874 records
+[2026-06-09T12:12:28]   C_D      →   10,130 records
+[2026-06-09T12:12:28]   C_LC     →   10,133 records
+[2026-06-09T12:12:28]   C_LD     →   10,512 records
+[2026-06-09T12:12:28]   C_LW     →        1 records
+[2026-06-09T12:12:28]   C_OGC    →    3,807 records
+[2026-06-09T12:12:28]   C_OS     →    5,270 records
+[2026-06-09T12:12:28]   C_P      →    3,911 records
+[2026-06-09T12:12:28]   H        →        1 records
+[2026-06-09T12:12:28]   I_CB     →    1,292 records
+[2026-06-09T12:12:28]   I_EB     →  434,438 records
+[2026-06-09T12:12:28]   I_LC     →   58,745 records
+[2026-06-09T12:12:28]   I_LD     →  690,974 records
+[2026-06-09T12:12:28]   I_LW     →   23,194 records
+[2026-06-09T12:12:28]   I_P      →  572,226 records
+[2026-06-09T12:12:28]   I_SC     →   98,788 records
+[2026-06-09T12:12:28]   FI_CODE : 27  |  AS_OF_DATE : 2025-12-31 00:00:00  |  VERSION : 2020-10-31
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:28] Running observations for : eCIB_Data_27_December_2025
+[2026-06-09T12:12:28] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28]   Exceptions logged : 920,220
+[2026-06-09T12:12:28] Severity
+[2026-06-09T12:12:28] CRITICAL      2399
+[2026-06-09T12:12:28] HIGH        766397
+[2026-06-09T12:12:28] LOW           1680
+[2026-06-09T12:12:28] MEDIUM      149744
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:28] Running observations for : eCIB_Data_27_August_2025
+[2026-06-09T12:12:28] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28]   Exceptions logged : 916,708
+[2026-06-09T12:12:28] Severity
+[2026-06-09T12:12:28] CRITICAL      2430
+[2026-06-09T12:12:28] HIGH        796519
+[2026-06-09T12:12:28] LOW           1392
+[2026-06-09T12:12:28] MEDIUM      116367
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:28] Running observations for : eCIB_Data_27_November_2025
+[2026-06-09T12:12:28] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28]   Exceptions logged : 924,388
+[2026-06-09T12:12:28] Severity
+[2026-06-09T12:12:28] CRITICAL      2402
+[2026-06-09T12:12:28] HIGH        769395
+[2026-06-09T12:12:28] LOW           1583
+[2026-06-09T12:12:28] MEDIUM      151008
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:28] Running observations for : eCIB_Data_27_October_2025
+[2026-06-09T12:12:28] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28]   Exceptions logged : 941,812
+[2026-06-09T12:12:28] Severity
+[2026-06-09T12:12:28] CRITICAL      2414
+[2026-06-09T12:12:28] HIGH        787089
+[2026-06-09T12:12:28] LOW           1510
+[2026-06-09T12:12:28] MEDIUM      150799
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:28] Running observations for : eCIB_Data_27_September_2025
+[2026-06-09T12:12:28] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28]   Exceptions logged : 945,900
+[2026-06-09T12:12:28] Severity
+[2026-06-09T12:12:28] CRITICAL      2480
+[2026-06-09T12:12:28] HIGH        788674
+[2026-06-09T12:12:28] LOW           1438
+[2026-06-09T12:12:28] MEDIUM      153308
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:28] Running observations for : Revised_eCIB_Data_27_July_2025
+[2026-06-09T12:12:28] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28]   Exceptions logged : 1,153,738
+[2026-06-09T12:12:28] Severity
+[2026-06-09T12:12:28] CRITICAL      2438
+[2026-06-09T12:12:28] HIGH        979799
+[2026-06-09T12:12:28] LOW           1338
+[2026-06-09T12:12:28] MEDIUM      170163
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:28] Running cross-month observations (6 months)
+[2026-06-09T12:12:28] ────────────────────────────────────────────────────────────
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28] [Export] Writing → F:\ecib_audit_tool_latest\reports\eCIB_Audit_Findings_20260609_120238.xlsx
+[2026-06-09T12:12:28] [Export] Writing per-observation CSVs → F:\ecib_audit_tool_latest\reports\eCIB_Audit_Findings_20260609_120238_DETAIL/
+[2026-06-09T12:12:28]   Obs1-Restructuring                            →      1,906 rows
+[2026-06-09T12:12:28]   Obs10-Branch                                  →      1,830 rows
+[2026-06-09T12:12:28]   Obs11-BusinessType                            →     28,956 rows
+[2026-06-09T12:12:28]   Obs12-Employment                              →  2,394,085 rows
+[2026-06-09T12:12:28]   Obs13-LoanMaturityDate                        →     24,506 rows
+[2026-06-09T12:12:28]   Obs15-InterimUpdates                          →      9,735 rows
+[2026-06-09T12:12:28]   Obs17-DataValidation                          →    258,632 rows
+[2026-06-09T12:12:28]   Obs18-FutureDates-IP                          →         40 rows
+[2026-06-09T12:12:28]   Obs19-CoBorrowerDup                           →         72 rows
+[2026-06-09T12:12:28]   Obs2-Provisioning                             →    481,116 rows
+[2026-06-09T12:12:28]   Obs21-CNIC-Integrity                          →         92 rows
+[2026-06-09T12:12:28]   Obs23-Negative-Amounts                        →          5 rows
+[2026-06-09T12:12:28]   Obs25-Unsecured-Limit                         →    520,714 rows
+[2026-06-09T12:12:28]   Obs26-Date-Sequences                          →      5,156 rows
+[2026-06-09T12:12:28]   Obs28-Invalid-Codes                           →          1 rows
+[2026-06-09T12:12:28]   Obs29-WriteOff-Consistency                    →      2,638 rows
+[2026-06-09T12:12:28]   Obs3-Collateral                               →    234,033 rows
+[2026-06-09T12:12:28]   Obs30-Overdue-Buckets                         →     14,286 rows
+[2026-06-09T12:12:28]   Obs34-Cross-Month-DropOff                     →     10,000 rows
+[2026-06-09T12:12:28]   Obs4-Limits                                   →    871,778 rows
+[2026-06-09T12:12:28]   Obs5-Classification                           →    873,732 rows
+[2026-06-09T12:12:28]   Obs6-DuplicateLoanAccNo                       →     47,904 rows
+[2026-06-09T12:12:28]   Obs7-WriteOff                                 →     31,435 rows
+[2026-06-09T12:12:28]   Obs8-CLC-Omission                             →          6 rows
+[2026-06-09T12:12:28]   Obs9-COS-Anomalies                            →        108 rows
+[2026-06-09T12:12:28] [Export] Complete → F:\ecib_audit_tool_latest\reports\eCIB_Audit_Findings_20260609_120238.xlsx
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28] ======================================================================
+[2026-06-09T12:12:28] COMBINED EXCEPTION SUMMARY
+[2026-06-09T12:12:28] ======================================================================
+[2026-06-09T12:12:28]                Observation                                                                       Obs_Label Severity   Count
+[2026-06-09T12:12:28]         Obs1-Restructuring                                              Repeated Restructuring Cross-Month     HIGH    1608
+[2026-06-09T12:12:28]         Obs1-Restructuring                                                          Repeated Restructuring     HIGH     298
+[2026-06-09T12:12:28]               Obs10-Branch                                                         10b-UAN as Branch Phone   MEDIUM    1776
+[2026-06-09T12:12:28]               Obs10-Branch                                                       10a-Zone-Address Mismatch     HIGH      54
+[2026-06-09T12:12:28]         Obs11-BusinessType                                              11-PvtLtd Name Wrong Business Type     HIGH   28956
+[2026-06-09T12:12:28]           Obs12-Employment                                               12a-EmployeeSince vs LOS Mismatch     HIGH 1767670
+[2026-06-09T12:12:28]           Obs12-Employment                                                         12b-Missing Designation   MEDIUM  625295
+[2026-06-09T12:12:28]           Obs12-Employment                                                           12b-Vague Designation   MEDIUM    1120
+[2026-06-09T12:12:28]     Obs13-LoanMaturityDate                                                        13-LoanDate=MaturityDate     HIGH   24399
+[2026-06-09T12:12:28]     Obs13-LoanMaturityDate                                                        13-MaturityDate<LoanDate     HIGH     107
+[2026-06-09T12:12:28]       Obs15-InterimUpdates                                              15-Possible Delayed Interim Update   MEDIUM    9732
+[2026-06-09T12:12:28]       Obs15-InterimUpdates                                            15-Paid-Full But DUE_SINCE Populated     HIGH       3
+[2026-06-09T12:12:28]       Obs17-DataValidation                                                    17-Zero Interest Rate (I_LD)   MEDIUM  245726
+[2026-06-09T12:12:28]       Obs17-DataValidation                                             17-Limit Statistical Outlier (I_LD)      LOW    8840
+[2026-06-09T12:12:28]       Obs17-DataValidation                                                    17-Zero Interest Rate (C_LD)   MEDIUM    3959
+[2026-06-09T12:12:28]       Obs17-DataValidation                                             17-Limit Statistical Outlier (C_LD)      LOW     101
+[2026-06-09T12:12:28]       Obs17-DataValidation                                                    17-Interest Rate >50% (I_LD)   MEDIUM       6
+[2026-06-09T12:12:28]       Obs18-FutureDates-IP                                                  18-UpdateDate<RelationshipDate   MEDIUM      40
+[2026-06-09T12:12:28]        Obs19-CoBorrowerDup                                                         19-Dup Co-Borrower CNIC   MEDIUM      36
+[2026-06-09T12:12:28]        Obs19-CoBorrowerDup                                                         19-Dup Co-Borrower Name   MEDIUM      36
+[2026-06-09T12:12:28]          Obs2-Provisioning                                                       2c-NPL No Provision (Ind)     HIGH  475197
+[2026-06-09T12:12:28]          Obs2-Provisioning                                                         2a-Prov>Principal (Ind)     HIGH    4009
+[2026-06-09T12:12:28]          Obs2-Provisioning                                                      2c-NPL No Provision (Corp)     HIGH    1330
+[2026-06-09T12:12:28]          Obs2-Provisioning                                               2b-Prov with Zero Principal (Ind)     HIGH     536
+[2026-06-09T12:12:28]          Obs2-Provisioning                                                        2a-Prov>Principal (Corp)     HIGH      44
+[2026-06-09T12:12:28]       Obs21-CNIC-Integrity                                                      21d-CNIC Missing Post-2005     HIGH      92
+[2026-06-09T12:12:28]     Obs23-Negative-Amounts                                                 23-Negative TOTAL_MARKUP_AMOUNT     HIGH       5
+[2026-06-09T12:12:28]      Obs25-Unsecured-Limit                                                     25-Unsecured Ind Limit>499K     HIGH  520617
+[2026-06-09T12:12:28]      Obs25-Unsecured-Limit                                                    25-Unsecured Corp Limit>499K     HIGH      97
+[2026-06-09T12:12:28]       Obs26-Date-Sequences                                                     26b-LoanDate<RelDate (I_LD)     HIGH    4884
+[2026-06-09T12:12:28]       Obs26-Date-Sequences                                                    26d-DueSince<LoanDate (I_LD)     HIGH     248
+[2026-06-09T12:12:28]       Obs26-Date-Sequences                                                    26d-DueSince<LoanDate (C_LD)     HIGH      24
+[2026-06-09T12:12:28]        Obs28-Invalid-Codes                                                    28-Invalid LOAN_CLASS (I_LD)     HIGH       1
+[2026-06-09T12:12:28] Obs29-WriteOff-Consistency                                                           29d-WO>10Years (I_LW)   MEDIUM    2448
+[2026-06-09T12:12:28] Obs29-WriteOff-Consistency                                                    29c-Recovery>WriteOff (I_LW)     HIGH     133
+[2026-06-09T12:12:28] Obs29-WriteOff-Consistency                                                         29e-Big WriteOff (I_LW)   MEDIUM      46
+[2026-06-09T12:12:28] Obs29-WriteOff-Consistency                                                    29c-Recovery>WriteOff (C_LW)     HIGH       8
+[2026-06-09T12:12:28] Obs29-WriteOff-Consistency                                                    29a-WO Date No Amount (I_LW)     HIGH       3
+[2026-06-09T12:12:28]            Obs3-Collateral     3b-Collateral Dropped (eCIB_Data_27_August_2025→eCIB_Data_27_December_2025)     HIGH   79734
+[2026-06-09T12:12:28]            Obs3-Collateral   3b-Collateral Dropped (eCIB_Data_27_October_2025→eCIB_Data_27_September_2025)     HIGH   61506
+[2026-06-09T12:12:28]            Obs3-Collateral 3b-Collateral Dropped (Revised_eCIB_Data_27_July_2025→eCIB_Data_27_August_2025)     HIGH   42888
+[2026-06-09T12:12:28]            Obs3-Collateral   3b-Collateral Dropped (eCIB_Data_27_December_2025→eCIB_Data_27_November_2025)     HIGH   27726
+[2026-06-09T12:12:28]            Obs3-Collateral    3b-Collateral Dropped (eCIB_Data_27_November_2025→eCIB_Data_27_October_2025)     HIGH   20142
+[2026-06-09T12:12:28]            Obs3-Collateral                                                        3a-Collateral=TotalLimit   MEDIUM    1169
+[2026-06-09T12:12:28]            Obs3-Collateral                                                         3a-Collateral<Principal     HIGH     852
+[2026-06-09T12:12:28]            Obs3-Collateral                                                        3a-Collateral<TotalLimit     HIGH      16
+[2026-06-09T12:12:28]      Obs30-Overdue-Buckets                                                   30a-Regular 90+ Overdue (Ind) CRITICAL   14049
+[2026-06-09T12:12:28]      Obs30-Overdue-Buckets                                                 30b-Regular 365+ Overdue (Corp) CRITICAL     237
+[2026-06-09T12:12:28]  Obs34-Cross-Month-DropOff  34-Loan DropOff (C_LD Revised_eCIB_Data_27_July_2025→eCIB_Data_27_August_2025)   MEDIUM    1000
+[2026-06-09T12:12:28]  Obs34-Cross-Month-DropOff      34-Loan DropOff (C_LD eCIB_Data_27_August_2025→eCIB_Data_27_December_2025)   MEDIUM    1000
+[2026-06-09T12:12:28]  Obs34-Cross-Month-DropOff    34-Loan DropOff (C_LD eCIB_Data_27_December_2025→eCIB_Data_27_November_2025)   MEDIUM    1000
+[2026-06-09T12:12:28]  Obs34-Cross-Month-DropOff     34-Loan DropOff (C_LD eCIB_Data_27_November_2025→eCIB_Data_27_October_2025)   MEDIUM    1000
+[2026-06-09T12:12:28]  Obs34-Cross-Month-DropOff    34-Loan DropOff (C_LD eCIB_Data_27_October_2025→eCIB_Data_27_September_2025)   MEDIUM    1000
+[2026-06-09T12:12:28]  Obs34-Cross-Month-DropOff  34-Loan DropOff (I_LD Revised_eCIB_Data_27_July_2025→eCIB_Data_27_August_2025)   MEDIUM    1000
+[2026-06-09T12:12:28]  Obs34-Cross-Month-DropOff      34-Loan DropOff (I_LD eCIB_Data_27_August_2025→eCIB_Data_27_December_2025)   MEDIUM    1000
+[2026-06-09T12:12:28]  Obs34-Cross-Month-DropOff    34-Loan DropOff (I_LD eCIB_Data_27_December_2025→eCIB_Data_27_November_2025)   MEDIUM    1000
+[2026-06-09T12:12:28]  Obs34-Cross-Month-DropOff     34-Loan DropOff (I_LD eCIB_Data_27_November_2025→eCIB_Data_27_October_2025)   MEDIUM    1000
+[2026-06-09T12:12:28]  Obs34-Cross-Month-DropOff    34-Loan DropOff (I_LD eCIB_Data_27_October_2025→eCIB_Data_27_September_2025)   MEDIUM    1000
+[2026-06-09T12:12:28]                Obs4-Limits          4b-Limit Dropped (eCIB_Data_27_August_2025→eCIB_Data_27_December_2025)     HIGH  221178
+[2026-06-09T12:12:28]                Obs4-Limits                                                        4c-Limit<Principal (Ind)     HIGH  186197
+[2026-06-09T12:12:28]                Obs4-Limits        4b-Limit Dropped (eCIB_Data_27_October_2025→eCIB_Data_27_September_2025)     HIGH  128946
+[2026-06-09T12:12:28]                Obs4-Limits        4b-Limit Dropped (eCIB_Data_27_December_2025→eCIB_Data_27_November_2025)     HIGH  120696
+[2026-06-09T12:12:28]                Obs4-Limits      4b-Limit Dropped (Revised_eCIB_Data_27_July_2025→eCIB_Data_27_August_2025)     HIGH  111882
+[2026-06-09T12:12:28]                Obs4-Limits         4b-Limit Dropped (eCIB_Data_27_November_2025→eCIB_Data_27_October_2025)     HIGH   91992
+[2026-06-09T12:12:28]                Obs4-Limits                                                       4c-Limit<Principal (Corp)     HIGH    7965
+[2026-06-09T12:12:28]                Obs4-Limits                                                                4a-Limit=1 (Ind)     HIGH    2922
+[2026-06-09T12:12:28]        Obs5-Classification                                                                5d-NPL Prov=0or1     HIGH  477411
+[2026-06-09T12:12:28]        Obs5-Classification                                                       5b-NPL No Overdue Amounts     HIGH  395671
+[2026-06-09T12:12:28]        Obs5-Classification                                                         5c-Provision on Regular     HIGH     374
+[2026-06-09T12:12:28]        Obs5-Classification                                                    5a-Regular with 365d Overdue CRITICAL     276
+[2026-06-09T12:12:28]    Obs6-DuplicateLoanAccNo                                                6-Same LoanAccNo Multi Borrowers     HIGH   47904
+[2026-06-09T12:12:28]              Obs7-WriteOff       7c-IND WO Dropped (eCIB_Data_27_December_2025→eCIB_Data_27_November_2025)     HIGH   13692
+[2026-06-09T12:12:28]              Obs7-WriteOff         7c-IND WO Dropped (eCIB_Data_27_August_2025→eCIB_Data_27_December_2025)     HIGH    8514
+[2026-06-09T12:12:28]              Obs7-WriteOff     7c-IND WO Dropped (Revised_eCIB_Data_27_July_2025→eCIB_Data_27_August_2025)     HIGH    4206
+[2026-06-09T12:12:28]              Obs7-WriteOff       7c-IND WO Dropped (eCIB_Data_27_October_2025→eCIB_Data_27_September_2025)     HIGH    2586
+[2026-06-09T12:12:28]              Obs7-WriteOff        7c-IND WO Dropped (eCIB_Data_27_November_2025→eCIB_Data_27_October_2025)     HIGH    2340
+[2026-06-09T12:12:28]              Obs7-WriteOff                                             7b-IND WO Multi-CNIC Same LoanAccNo     HIGH      73
+[2026-06-09T12:12:28]              Obs7-WriteOff                                                             7a-Corp WO Repeated     HIGH      24
+[2026-06-09T12:12:28]          Obs8-CLC-Omission                                               8-Secured Corp Loan No Collateral     HIGH       5
+[2026-06-09T12:12:28]          Obs8-CLC-Omission                                                             C_LC Dataset Absent CRITICAL       1
+[2026-06-09T12:12:28]         Obs9-COS-Anomalies                                                9b-Corporate Name in Father Name     HIGH     108
+[2026-06-09T12:12:28] 
+[2026-06-09T12:12:28] Total exceptions : 5,812,766
+[2026-06-09T12:12:28] Output           : F:\ecib_audit_tool_latest\reports\eCIB_Audit_Findings_20260609_120238.xlsx
+[2026-06-09T12:12:28] ======================================================================
+[2026-06-22T12:50:04] Splitting eCIB_Data_27_December_2025.csv
+[2026-06-22T12:50:07] Splitting eCIB_Data_27_August_2025.csv
+[2026-06-22T12:50:11] Splitting eCIB_Data_27_November_2025.csv
+[2026-06-22T12:50:14] Splitting eCIB_Data_27_October_2025.csv
+[2026-06-22T12:50:17] Splitting eCIB_Data_27_September_2025.csv
+[2026-06-22T12:50:21] Splitting Revised_eCIB_Data_27_July_2025.csv
+[2026-06-22T13:02:41] ======================================================================
+[2026-06-22T13:02:41] eCIB INTERNAL AUDIT ANALYTICS FRAMEWORK v2.0
+[2026-06-22T13:02:41] Run : 2026-06-22 12:50:28
+[2026-06-22T13:02:41] ======================================================================
+[2026-06-22T13:02:41] Observations loaded : 34 modules from observations/
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] Processing load : eCIB_Data_27_December_2025 — splits
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41] [Loader] Loaded 16 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_December_2025\splits
+[2026-06-22T13:02:41]   B        →      934 records
+[2026-06-22T13:02:41]   C_D      →    9,775 records
+[2026-06-22T13:02:41]   C_LC     →    8,712 records
+[2026-06-22T13:02:41]   C_LD     →    9,264 records
+[2026-06-22T13:02:41]   C_LW     →       10 records
+[2026-06-22T13:02:41]   C_OGC    →    3,751 records
+[2026-06-22T13:02:41]   C_OS     →    5,093 records
+[2026-06-22T13:02:41]   C_P      →    3,978 records
+[2026-06-22T13:02:41]   H        →        1 records
+[2026-06-22T13:02:41]   I_CB     →    1,468 records
+[2026-06-22T13:02:41]   I_EB     →  421,106 records
+[2026-06-22T13:02:41]   I_LC     →   64,185 records
+[2026-06-22T13:02:41]   I_LD     →  691,526 records
+[2026-06-22T13:02:41]   I_LW     →   25,559 records
+[2026-06-22T13:02:41]   I_P      →  589,754 records
+[2026-06-22T13:02:41]   I_SC     →  100,368 records
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] Processing load : eCIB_Data_27_August_2025 — splits
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41] [Loader] Loaded 15 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_August_2025\splits
+[2026-06-22T13:02:41]   B        →      883 records
+[2026-06-22T13:02:41]   C_D      →   10,063 records
+[2026-06-22T13:02:41]   C_LC     →   10,568 records
+[2026-06-22T13:02:41]   C_LD     →   10,873 records
+[2026-06-22T13:02:41]   C_OGC    →    3,718 records
+[2026-06-22T13:02:41]   C_OS     →    5,293 records
+[2026-06-22T13:02:41]   C_P      →    3,943 records
+[2026-06-22T13:02:41]   H        →        1 records
+[2026-06-22T13:02:41]   I_CB     →    1,411 records
+[2026-06-22T13:02:41]   I_EB     →  433,156 records
+[2026-06-22T13:02:41]   I_LC     →   60,399 records
+[2026-06-22T13:02:41]   I_LD     →  668,256 records
+[2026-06-22T13:02:41]   I_LW     →   22,909 records
+[2026-06-22T13:02:41]   I_P      →  572,386 records
+[2026-06-22T13:02:41]   I_SC     →  102,144 records
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] Processing load : eCIB_Data_27_November_2025 — splits
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41] [Loader] Loaded 15 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_November_2025\splits
+[2026-06-22T13:02:41]   B        →      908 records
+[2026-06-22T13:02:41]   C_D      →    9,730 records
+[2026-06-22T13:02:41]   C_LD     →    8,228 records
+[2026-06-22T13:02:41]   C_LW     →        4 records
+[2026-06-22T13:02:41]   C_OGC    →    2,305 records
+[2026-06-22T13:02:41]   C_OS     →    5,118 records
+[2026-06-22T13:02:41]   C_P      →    3,956 records
+[2026-06-22T13:02:41]   H        →        1 records
+[2026-06-22T13:02:41]   I_CB     →    1,487 records
+[2026-06-22T13:02:41]   I_EB     →  423,395 records
+[2026-06-22T13:02:41]   I_LC     →   62,248 records
+[2026-06-22T13:02:41]   I_LD     →  683,897 records
+[2026-06-22T13:02:41]   I_LW     →   23,888 records
+[2026-06-22T13:02:41]   I_P      →  585,669 records
+[2026-06-22T13:02:41]   I_SC     →  100,796 records
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] Processing load : eCIB_Data_27_October_2025 — splits
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41] [Loader] Loaded 16 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_October_2025\splits
+[2026-06-22T13:02:41]   B        →      907 records
+[2026-06-22T13:02:41]   C_D      →    9,870 records
+[2026-06-22T13:02:41]   C_LC     →   11,027 records
+[2026-06-22T13:02:41]   C_LD     →   11,350 records
+[2026-06-22T13:02:41]   C_LW     →        6 records
+[2026-06-22T13:02:41]   C_OGC    →    2,318 records
+[2026-06-22T13:02:41]   C_OS     →    5,171 records
+[2026-06-22T13:02:41]   C_P      →    4,045 records
+[2026-06-22T13:02:41]   H        →        1 records
+[2026-06-22T13:02:41]   I_CB     →    1,512 records
+[2026-06-22T13:02:41]   I_EB     →  427,109 records
+[2026-06-22T13:02:41]   I_LC     →   63,271 records
+[2026-06-22T13:02:41]   I_LD     →  680,883 records
+[2026-06-22T13:02:41]   I_LW     →   24,174 records
+[2026-06-22T13:02:41]   I_P      →  582,402 records
+[2026-06-22T13:02:41]   I_SC     →  101,107 records
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] Processing load : eCIB_Data_27_September_2025 — splits
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41] [Loader] Loaded 16 datasets from F:\ecib_audit_tool_latest\workspace\months\eCIB_Data_27_September_2025\splits
+[2026-06-22T13:02:41]   B        →      895 records
+[2026-06-22T13:02:41]   C_D      →    9,971 records
+[2026-06-22T13:02:41]   C_LC     →   10,837 records
+[2026-06-22T13:02:41]   C_LD     →   12,096 records
+[2026-06-22T13:02:41]   C_LW     →        2 records
+[2026-06-22T13:02:41]   C_OGC    →    2,367 records
+[2026-06-22T13:02:41]   C_OS     →    5,247 records
+[2026-06-22T13:02:41]   C_P      →    4,010 records
+[2026-06-22T13:02:41]   H        →        1 records
+[2026-06-22T13:02:41]   I_CB     →    1,488 records
+[2026-06-22T13:02:41]   I_EB     →  430,565 records
+[2026-06-22T13:02:41]   I_LC     →   61,814 records
+[2026-06-22T13:02:41]   I_LD     →  678,410 records
+[2026-06-22T13:02:41]   I_LW     →   24,497 records
+[2026-06-22T13:02:41]   I_P      →  579,600 records
+[2026-06-22T13:02:41]   I_SC     →  101,776 records
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] Processing load : Revised_eCIB_Data_27_July_2025 — splits
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41] [Loader] Loaded 16 datasets from F:\ecib_audit_tool_latest\workspace\months\Revised_eCIB_Data_27_July_2025\splits
+[2026-06-22T13:02:41]   B        →      874 records
+[2026-06-22T13:02:41]   C_D      →   10,130 records
+[2026-06-22T13:02:41]   C_LC     →   10,133 records
+[2026-06-22T13:02:41]   C_LD     →   10,512 records
+[2026-06-22T13:02:41]   C_LW     →        1 records
+[2026-06-22T13:02:41]   C_OGC    →    3,807 records
+[2026-06-22T13:02:41]   C_OS     →    5,270 records
+[2026-06-22T13:02:41]   C_P      →    3,911 records
+[2026-06-22T13:02:41]   H        →        1 records
+[2026-06-22T13:02:41]   I_CB     →    1,292 records
+[2026-06-22T13:02:41]   I_EB     →  434,438 records
+[2026-06-22T13:02:41]   I_LC     →   58,745 records
+[2026-06-22T13:02:41]   I_LD     →  690,974 records
+[2026-06-22T13:02:41]   I_LW     →   23,194 records
+[2026-06-22T13:02:41]   I_P      →  572,226 records
+[2026-06-22T13:02:41]   I_SC     →   98,788 records
+[2026-06-22T13:02:41]   FI_CODE : 27  |  AS_OF_DATE : 2025-12-31 00:00:00  |  VERSION : 2020-10-31
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] Running observations for : eCIB_Data_27_December_2025
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41]   Exceptions logged : 920,515
+[2026-06-22T13:02:41] Severity
+[2026-06-22T13:02:41] CRITICAL      2399
+[2026-06-22T13:02:41] HIGH        766692
+[2026-06-22T13:02:41] LOW           1680
+[2026-06-22T13:02:41] MEDIUM      149744
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] Running observations for : eCIB_Data_27_August_2025
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41]   Exceptions logged : 917,006
+[2026-06-22T13:02:41] Severity
+[2026-06-22T13:02:41] CRITICAL      2430
+[2026-06-22T13:02:41] HIGH        796817
+[2026-06-22T13:02:41] LOW           1392
+[2026-06-22T13:02:41] MEDIUM      116367
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] Running observations for : eCIB_Data_27_November_2025
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41]   Exceptions logged : 924,685
+[2026-06-22T13:02:41] Severity
+[2026-06-22T13:02:41] CRITICAL      2402
+[2026-06-22T13:02:41] HIGH        769692
+[2026-06-22T13:02:41] LOW           1583
+[2026-06-22T13:02:41] MEDIUM      151008
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] Running observations for : eCIB_Data_27_October_2025
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41]   Exceptions logged : 942,109
+[2026-06-22T13:02:41] Severity
+[2026-06-22T13:02:41] CRITICAL      2414
+[2026-06-22T13:02:41] HIGH        787386
+[2026-06-22T13:02:41] LOW           1510
+[2026-06-22T13:02:41] MEDIUM      150799
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] Running observations for : eCIB_Data_27_September_2025
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41]   Exceptions logged : 946,197
+[2026-06-22T13:02:41] Severity
+[2026-06-22T13:02:41] CRITICAL      2480
+[2026-06-22T13:02:41] HIGH        788971
+[2026-06-22T13:02:41] LOW           1438
+[2026-06-22T13:02:41] MEDIUM      153308
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] Running observations for : Revised_eCIB_Data_27_July_2025
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41]   Exceptions logged : 1,154,045
+[2026-06-22T13:02:41] Severity
+[2026-06-22T13:02:41] CRITICAL      2438
+[2026-06-22T13:02:41] HIGH        980106
+[2026-06-22T13:02:41] LOW           1338
+[2026-06-22T13:02:41] MEDIUM      170163
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] Running cross-month observations (6 months)
+[2026-06-22T13:02:41] ────────────────────────────────────────────────────────────
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41] [Export] Writing → F:\ecib_audit_tool_latest\reports\eCIB_Audit_Findings_20260622_125028.xlsx
+[2026-06-22T13:02:41] [Export] Writing per-observation CSVs → F:\ecib_audit_tool_latest\reports\eCIB_Audit_Findings_20260622_125028_DETAIL/
+[2026-06-22T13:02:41]   Obs1-Restructuring                            →      1,906 rows
+[2026-06-22T13:02:41]   Obs10-Branch                                  →      1,830 rows
+[2026-06-22T13:02:41]   Obs11-BusinessType                            →     28,956 rows
+[2026-06-22T13:02:41]   Obs12-Employment                              →  2,395,876 rows
+[2026-06-22T13:02:41]   Obs13-LoanMaturityDate                        →     24,506 rows
+[2026-06-22T13:02:41]   Obs15-InterimUpdates                          →      9,735 rows
+[2026-06-22T13:02:41]   Obs17-DataValidation                          →    258,632 rows
+[2026-06-22T13:02:41]   Obs18-FutureDates-IP                          →         40 rows
+[2026-06-22T13:02:41]   Obs19-CoBorrowerDup                           →         72 rows
+[2026-06-22T13:02:41]   Obs2-Provisioning                             →    481,116 rows
+[2026-06-22T13:02:41]   Obs21-CNIC-Integrity                          →         92 rows
+[2026-06-22T13:02:41]   Obs23-Negative-Amounts                        →          5 rows
+[2026-06-22T13:02:41]   Obs25-Unsecured-Limit                         →    520,714 rows
+[2026-06-22T13:02:41]   Obs26-Date-Sequences                          →      5,156 rows
+[2026-06-22T13:02:41]   Obs28-Invalid-Codes                           →          1 rows
+[2026-06-22T13:02:41]   Obs29-WriteOff-Consistency                    →      2,638 rows
+[2026-06-22T13:02:41]   Obs3-Collateral                               →    234,033 rows
+[2026-06-22T13:02:41]   Obs30-Overdue-Buckets                         →     14,286 rows
+[2026-06-22T13:02:41]   Obs34-Cross-Month-DropOff                     →     10,000 rows
+[2026-06-22T13:02:41]   Obs4-Limits                                   →    871,778 rows
+[2026-06-22T13:02:41]   Obs5-Classification                           →    873,732 rows
+[2026-06-22T13:02:41]   Obs6-DuplicateLoanAccNo                       →     47,904 rows
+[2026-06-22T13:02:41]   Obs7-WriteOff                                 →     31,435 rows
+[2026-06-22T13:02:41]   Obs8-CLC-Omission                             →          6 rows
+[2026-06-22T13:02:41]   Obs9-COS-Anomalies                            →        108 rows
+[2026-06-22T13:02:41] [Export] Complete → F:\ecib_audit_tool_latest\reports\eCIB_Audit_Findings_20260622_125028.xlsx
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41] ======================================================================
+[2026-06-22T13:02:41] COMBINED EXCEPTION SUMMARY
+[2026-06-22T13:02:41] ======================================================================
+[2026-06-22T13:02:41]                Observation                                                                       Obs_Label Severity   Count
+[2026-06-22T13:02:41]         Obs1-Restructuring                                              Repeated Restructuring Cross-Month     HIGH    1608
+[2026-06-22T13:02:41]         Obs1-Restructuring                                                          Repeated Restructuring     HIGH     298
+[2026-06-22T13:02:41]               Obs10-Branch                                                         10b-UAN as Branch Phone   MEDIUM    1776
+[2026-06-22T13:02:41]               Obs10-Branch                                                       10a-Zone-Address Mismatch     HIGH      54
+[2026-06-22T13:02:41]         Obs11-BusinessType                                              11-PvtLtd Name Wrong Business Type     HIGH   28956
+[2026-06-22T13:02:41]           Obs12-Employment                                               12a-EmployeeSince vs LOS Mismatch     HIGH 1769461
+[2026-06-22T13:02:41]           Obs12-Employment                                                         12b-Missing Designation   MEDIUM  625295
+[2026-06-22T13:02:41]           Obs12-Employment                                                           12b-Vague Designation   MEDIUM    1120
+[2026-06-22T13:02:41]     Obs13-LoanMaturityDate                                                        13-LoanDate=MaturityDate     HIGH   24399
+[2026-06-22T13:02:41]     Obs13-LoanMaturityDate                                                        13-MaturityDate<LoanDate     HIGH     107
+[2026-06-22T13:02:41]       Obs15-InterimUpdates                                              15-Possible Delayed Interim Update   MEDIUM    9732
+[2026-06-22T13:02:41]       Obs15-InterimUpdates                                            15-Paid-Full But DUE_SINCE Populated     HIGH       3
+[2026-06-22T13:02:41]       Obs17-DataValidation                                                    17-Zero Interest Rate (I_LD)   MEDIUM  245726
+[2026-06-22T13:02:41]       Obs17-DataValidation                                             17-Limit Statistical Outlier (I_LD)      LOW    8840
+[2026-06-22T13:02:41]       Obs17-DataValidation                                                    17-Zero Interest Rate (C_LD)   MEDIUM    3959
+[2026-06-22T13:02:41]       Obs17-DataValidation                                             17-Limit Statistical Outlier (C_LD)      LOW     101
+[2026-06-22T13:02:41]       Obs17-DataValidation                                                    17-Interest Rate >50% (I_LD)   MEDIUM       6
+[2026-06-22T13:02:41]       Obs18-FutureDates-IP                                                  18-UpdateDate<RelationshipDate   MEDIUM      40
+[2026-06-22T13:02:41]        Obs19-CoBorrowerDup                                                         19-Dup Co-Borrower CNIC   MEDIUM      36
+[2026-06-22T13:02:41]        Obs19-CoBorrowerDup                                                         19-Dup Co-Borrower Name   MEDIUM      36
+[2026-06-22T13:02:41]          Obs2-Provisioning                                                       2c-NPL No Provision (Ind)     HIGH  475197
+[2026-06-22T13:02:41]          Obs2-Provisioning                                                         2a-Prov>Principal (Ind)     HIGH    4009
+[2026-06-22T13:02:41]          Obs2-Provisioning                                                      2c-NPL No Provision (Corp)     HIGH    1330
+[2026-06-22T13:02:41]          Obs2-Provisioning                                               2b-Prov with Zero Principal (Ind)     HIGH     536
+[2026-06-22T13:02:41]          Obs2-Provisioning                                                        2a-Prov>Principal (Corp)     HIGH      44
+[2026-06-22T13:02:41]       Obs21-CNIC-Integrity                                                      21d-CNIC Missing Post-2005     HIGH      92
+[2026-06-22T13:02:41]     Obs23-Negative-Amounts                                                 23-Negative TOTAL_MARKUP_AMOUNT     HIGH       5
+[2026-06-22T13:02:41]      Obs25-Unsecured-Limit                                                     25-Unsecured Ind Limit>499K     HIGH  520617
+[2026-06-22T13:02:41]      Obs25-Unsecured-Limit                                                    25-Unsecured Corp Limit>499K     HIGH      97
+[2026-06-22T13:02:41]       Obs26-Date-Sequences                                                     26b-LoanDate<RelDate (I_LD)     HIGH    4884
+[2026-06-22T13:02:41]       Obs26-Date-Sequences                                                    26d-DueSince<LoanDate (I_LD)     HIGH     248
+[2026-06-22T13:02:41]       Obs26-Date-Sequences                                                    26d-DueSince<LoanDate (C_LD)     HIGH      24
+[2026-06-22T13:02:41]        Obs28-Invalid-Codes                                                    28-Invalid LOAN_CLASS (I_LD)     HIGH       1
+[2026-06-22T13:02:41] Obs29-WriteOff-Consistency                                                           29d-WO>10Years (I_LW)   MEDIUM    2448
+[2026-06-22T13:02:41] Obs29-WriteOff-Consistency                                                    29c-Recovery>WriteOff (I_LW)     HIGH     133
+[2026-06-22T13:02:41] Obs29-WriteOff-Consistency                                                         29e-Big WriteOff (I_LW)   MEDIUM      46
+[2026-06-22T13:02:41] Obs29-WriteOff-Consistency                                                    29c-Recovery>WriteOff (C_LW)     HIGH       8
+[2026-06-22T13:02:41] Obs29-WriteOff-Consistency                                                    29a-WO Date No Amount (I_LW)     HIGH       3
+[2026-06-22T13:02:41]            Obs3-Collateral     3b-Collateral Dropped (eCIB_Data_27_August_2025→eCIB_Data_27_December_2025)     HIGH   79734
+[2026-06-22T13:02:41]            Obs3-Collateral   3b-Collateral Dropped (eCIB_Data_27_October_2025→eCIB_Data_27_September_2025)     HIGH   61506
+[2026-06-22T13:02:41]            Obs3-Collateral 3b-Collateral Dropped (Revised_eCIB_Data_27_July_2025→eCIB_Data_27_August_2025)     HIGH   42888
+[2026-06-22T13:02:41]            Obs3-Collateral   3b-Collateral Dropped (eCIB_Data_27_December_2025→eCIB_Data_27_November_2025)     HIGH   27726
+[2026-06-22T13:02:41]            Obs3-Collateral    3b-Collateral Dropped (eCIB_Data_27_November_2025→eCIB_Data_27_October_2025)     HIGH   20142
+[2026-06-22T13:02:41]            Obs3-Collateral                                                        3a-Collateral=TotalLimit   MEDIUM    1169
+[2026-06-22T13:02:41]            Obs3-Collateral                                                         3a-Collateral<Principal     HIGH     852
+[2026-06-22T13:02:41]            Obs3-Collateral                                                        3a-Collateral<TotalLimit     HIGH      16
+[2026-06-22T13:02:41]      Obs30-Overdue-Buckets                                                   30a-Regular 90+ Overdue (Ind) CRITICAL   14049
+[2026-06-22T13:02:41]      Obs30-Overdue-Buckets                                                 30b-Regular 365+ Overdue (Corp) CRITICAL     237
+[2026-06-22T13:02:41]  Obs34-Cross-Month-DropOff  34-Loan DropOff (C_LD Revised_eCIB_Data_27_July_2025→eCIB_Data_27_August_2025)   MEDIUM    1000
+[2026-06-22T13:02:41]  Obs34-Cross-Month-DropOff      34-Loan DropOff (C_LD eCIB_Data_27_August_2025→eCIB_Data_27_December_2025)   MEDIUM    1000
+[2026-06-22T13:02:41]  Obs34-Cross-Month-DropOff    34-Loan DropOff (C_LD eCIB_Data_27_December_2025→eCIB_Data_27_November_2025)   MEDIUM    1000
+[2026-06-22T13:02:41]  Obs34-Cross-Month-DropOff     34-Loan DropOff (C_LD eCIB_Data_27_November_2025→eCIB_Data_27_October_2025)   MEDIUM    1000
+[2026-06-22T13:02:41]  Obs34-Cross-Month-DropOff    34-Loan DropOff (C_LD eCIB_Data_27_October_2025→eCIB_Data_27_September_2025)   MEDIUM    1000
+[2026-06-22T13:02:41]  Obs34-Cross-Month-DropOff  34-Loan DropOff (I_LD Revised_eCIB_Data_27_July_2025→eCIB_Data_27_August_2025)   MEDIUM    1000
+[2026-06-22T13:02:41]  Obs34-Cross-Month-DropOff      34-Loan DropOff (I_LD eCIB_Data_27_August_2025→eCIB_Data_27_December_2025)   MEDIUM    1000
+[2026-06-22T13:02:41]  Obs34-Cross-Month-DropOff    34-Loan DropOff (I_LD eCIB_Data_27_December_2025→eCIB_Data_27_November_2025)   MEDIUM    1000
+[2026-06-22T13:02:41]  Obs34-Cross-Month-DropOff     34-Loan DropOff (I_LD eCIB_Data_27_November_2025→eCIB_Data_27_October_2025)   MEDIUM    1000
+[2026-06-22T13:02:41]  Obs34-Cross-Month-DropOff    34-Loan DropOff (I_LD eCIB_Data_27_October_2025→eCIB_Data_27_September_2025)   MEDIUM    1000
+[2026-06-22T13:02:41]                Obs4-Limits          4b-Limit Dropped (eCIB_Data_27_August_2025→eCIB_Data_27_December_2025)     HIGH  221178
+[2026-06-22T13:02:41]                Obs4-Limits                                                        4c-Limit<Principal (Ind)     HIGH  186197
+[2026-06-22T13:02:41]                Obs4-Limits        4b-Limit Dropped (eCIB_Data_27_October_2025→eCIB_Data_27_September_2025)     HIGH  128946
+[2026-06-22T13:02:41]                Obs4-Limits        4b-Limit Dropped (eCIB_Data_27_December_2025→eCIB_Data_27_November_2025)     HIGH  120696
+[2026-06-22T13:02:41]                Obs4-Limits      4b-Limit Dropped (Revised_eCIB_Data_27_July_2025→eCIB_Data_27_August_2025)     HIGH  111882
+[2026-06-22T13:02:41]                Obs4-Limits         4b-Limit Dropped (eCIB_Data_27_November_2025→eCIB_Data_27_October_2025)     HIGH   91992
+[2026-06-22T13:02:41]                Obs4-Limits                                                       4c-Limit<Principal (Corp)     HIGH    7965
+[2026-06-22T13:02:41]                Obs4-Limits                                                                4a-Limit=1 (Ind)     HIGH    2922
+[2026-06-22T13:02:41]        Obs5-Classification                                                                5d-NPL Prov=0or1     HIGH  477411
+[2026-06-22T13:02:41]        Obs5-Classification                                                       5b-NPL No Overdue Amounts     HIGH  395671
+[2026-06-22T13:02:41]        Obs5-Classification                                                         5c-Provision on Regular     HIGH     374
+[2026-06-22T13:02:41]        Obs5-Classification                                                    5a-Regular with 365d Overdue CRITICAL     276
+[2026-06-22T13:02:41]    Obs6-DuplicateLoanAccNo                                                6-Same LoanAccNo Multi Borrowers     HIGH   47904
+[2026-06-22T13:02:41]              Obs7-WriteOff       7c-IND WO Dropped (eCIB_Data_27_December_2025→eCIB_Data_27_November_2025)     HIGH   13692
+[2026-06-22T13:02:41]              Obs7-WriteOff         7c-IND WO Dropped (eCIB_Data_27_August_2025→eCIB_Data_27_December_2025)     HIGH    8514
+[2026-06-22T13:02:41]              Obs7-WriteOff     7c-IND WO Dropped (Revised_eCIB_Data_27_July_2025→eCIB_Data_27_August_2025)     HIGH    4206
+[2026-06-22T13:02:41]              Obs7-WriteOff       7c-IND WO Dropped (eCIB_Data_27_October_2025→eCIB_Data_27_September_2025)     HIGH    2586
+[2026-06-22T13:02:41]              Obs7-WriteOff        7c-IND WO Dropped (eCIB_Data_27_November_2025→eCIB_Data_27_October_2025)     HIGH    2340
+[2026-06-22T13:02:41]              Obs7-WriteOff                                             7b-IND WO Multi-CNIC Same LoanAccNo     HIGH      73
+[2026-06-22T13:02:41]              Obs7-WriteOff                                                             7a-Corp WO Repeated     HIGH      24
+[2026-06-22T13:02:41]          Obs8-CLC-Omission                                               8-Secured Corp Loan No Collateral     HIGH       5
+[2026-06-22T13:02:41]          Obs8-CLC-Omission                                                             C_LC Dataset Absent CRITICAL       1
+[2026-06-22T13:02:41]         Obs9-COS-Anomalies                                                9b-Corporate Name in Father Name     HIGH     108
+[2026-06-22T13:02:41] 
+[2026-06-22T13:02:41] Total exceptions : 5,814,557
+[2026-06-22T13:02:41] Output           : F:\ecib_audit_tool_latest\reports\eCIB_Audit_Findings_20260622_125028.xlsx
+[2026-06-22T13:02:41] ======================================================================
